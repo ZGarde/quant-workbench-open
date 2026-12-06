@@ -1,0 +1,50 @@
+.cf-price-chart {
+  min-width: 0;
+  color: #203941;
+  padding: 16px;
+  margin: 12px 0;
+  border: 1px solid #d8e4e2;
+  border-radius: 7px;
+  background: #fff;
+  font-variant-numeric: tabular-nums;
+}
+.cf-price-chart header, .cf-price-tools, .cf-price-modes, .cf-price-legend, .cf-price-pan {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+}
+.cf-price-chart header {justify-content: space-between; margin-bottom: 10px}
+.cf-price-chart header h4 {font-size: 15px; margin: 0}
+.cf-price-chart header span, .cf-price-legend, .cf-price-source, .cf-price-pan, .cf-price-chart > a {font-size: 11px; color: #50676d}
+.cf-price-tools {gap: 6px}
+.cf-price-chart [data-cpc-session-tail] {margin:8px 0; font-size:12px; line-height:1.6}
+.cf-price-tools label {display: inline-flex; align-items: center; gap: 3px; width: auto; font-size: 11px}
+.cf-price-tools label[hidden] {display:none}
+.cf-price-tools button, .cf-price-tools select {
+  width: auto; border: 1px solid #cbdad7; border-radius: 4px; background: #fff; color: #28484b;
+  padding: 5px 7px; font: inherit; font-size: 12px; line-height: 1.4;
+}
+.cf-price-modes {gap: 0}
+.cf-price-modes button {border-radius: 0}
+.cf-price-modes button + button {margin-left: -1px}
+.cf-price-modes button:first-child {border-radius: 4px 0 0 4px}
+.cf-price-modes button:last-child {border-radius: 0 4px 4px 0}
+.cf-price-tools button[aria-pressed=true] {background: #176c61; color: white; border-color: #176c61}
+.cf-price-tools :disabled {opacity: .5; cursor: default}
+.cf-price-chart :focus-visible {outline: 2px solid #08796b; outline-offset: 2px}
+.cf-price-legend {margin: 9px 0 4px; gap: 10px}
+.cf-price-tip {min-height: 2.7em; font-size: 12px; line-height: 1.35; color: #35555b; overflow-wrap: anywhere}
+.cf-price-plot {min-width: 0; touch-action: none; user-select: none; overscroll-behavior: contain; cursor: grab}
+.cf-price-plot.mw-dragging {cursor: grabbing}
+.cf-price-plot svg {width: 100%; display: block; touch-action: none}
+.cf-price-plot p {margin: 0; padding: 22px 8px; font-size: 13px; color: #526a6e}
+.cf-price-pan {justify-content: space-between; padding: 6px 0}
+.cf-price-pan label {display: flex; align-items: center; gap: 6px; flex: 1; width: auto}
+.cf-price-pan input {flex: 1; min-width: 40px; width: auto; accent-color: #16796b}
+.cf-price-source {overflow-wrap: anywhere; line-height: 1.5}
+.cf-price-chart > a {color: #146d61}
+@media(max-width:650px) {
+  .cf-price-chart {padding: 10px}
+  .cf-price-tools {gap: 6px 4px}
+  .cf-price-tools > label {font-size: 10px}
+  .cf-price-plot svg {min-height: 145px}
+  .cf-price-tip {min-height: 3.4em}
+}

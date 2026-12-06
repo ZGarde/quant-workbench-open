@@ -1,0 +1,92 @@
+.learning { max-width: 1540px; margin: 0 auto; }
+.learning [hidden] { display: none !important; }
+.learning .learning-heading h1 { margin: 0; font-size: clamp(26px, 2.7vw, 36px); letter-spacing: -.04em; }
+.learning p { font-size: 13px; line-height: 1.8; overflow-wrap: anywhere; }
+.learning-heading p, .learning-article header p { color: #536b70; margin: 8px 0 20px; }
+.learning-tabs { display:flex; flex-wrap:wrap; border-bottom:1px solid #cad6d4; gap:0 clamp(14px,2vw,26px); margin:22px 0; }
+.learning-tabs button { border:0; border-bottom:3px solid transparent; background:none; color:var(--muted); padding:8px 0 12px; font-size:14px; }
+.learning-tabs button[aria-pressed=true] { border-bottom-color:var(--accent); color:var(--accent); font-weight:650; }
+.learning-layout { display:grid; grid-template-columns:minmax(175px,22%) minmax(0,1fr); align-items:start; gap:20px; }
+.learning-index, .learning-article { min-width:0; border:1px solid var(--line); border-radius:8px; background:white; }
+.learning-index { padding:16px 12px; }
+.learning h2 { margin:0; line-height:1.4; }
+.learning-index h2 { font-size:14px; padding:0 6px 12px; }
+.learning-index h2 small, .learning-meta { font-size:11px; line-height:1.6; color:#62797a; font-weight:400; }
+.learning-index input { margin-bottom:8px; }
+.learning-index button[data-l-module], .learning-index button[data-l-task] { border:0; border-left:3px solid transparent; text-align:left; background:transparent; width:100%; padding:9px 10px; display:block; font-size:12px; line-height:1.6; color:#405557; overflow-wrap:anywhere; }
+.learning-index button[aria-current=true] { border-left-color:var(--accent); color:#0e695b; background:#edf6f2; }
+.learning-index button:hover, .learning-link:hover { background:#f2f7f5; }
+.learning-index button small { display:block; color:#62797a; font-size:10px; }
+.learning-index-group + .learning-index-group { margin-top:14px; border-top:1px solid var(--line); padding-top:10px; }
+.learning .learning-index-group h3 { color:#62797a; font-size:11px; margin:8px 8px 4px; }
+.learning-index-group button[data-l-module] { display:flex; align-items:baseline; gap:9px; }
+.learning-step-number { min-width:2ch; text-align:right; color:#467269; font-variant-numeric:tabular-nums; }
+.learning-step-header, .learning-source-heading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px 12px; }
+.learning-step-nav { display:flex; gap:5px; }
+.learning-step-header .learning-meta { font-size:12px; color:#436b61; }
+.learning-exercise { border-left:3px solid #8bbba9; padding:2px 12px; margin:20px 0 0; }
+.learning .learning-exercise h3 { margin:0 0 3px; color:#307164; font-size:12px; }
+.learning-exercise p { margin:0; }
+.learning-source-heading { margin-bottom:8px; }
+.learning .learning-source-heading h3 { margin:0; }
+.learning-article { padding:clamp(18px,2.6vw,34px); }
+.learning-article header h2 { font-size:clamp(20px,2vw,28px); margin:8px 0; letter-spacing:-.03em; }
+.learning h3 { font-size:14px; margin:0 0 8px; }
+.learning-flow { display:grid; grid-template-columns:1fr auto 1fr; align-items:stretch; background:#f4f8f6; padding:16px; gap:18px; border-radius:5px; }
+.learning-flow p, .learning-run-code p { margin:0; font-size:12px; }
+.learning-flow > span { align-self:center; color:#71908a; }
+.learning-flow h3 { color:#307164; font-size:12px; margin-bottom:3px; }
+.learning-connections { display:grid; gap:8px; color:var(--muted); font-size:12px; margin:14px 0 22px; }
+.learning-link { border:1px solid #c8dbd4; background:#fff; color:#206a5a; border-radius:5px; margin:2px 3px; padding:4px 9px; font-size:12px; }
+.learning-source, .learning-run-code { border-top:1px solid var(--line); padding-top:18px; }
+.learning-run-code { margin-top:22px; }
+.learning-source select { max-width:100%; font:inherit; font-size:13px; }
+.learning-focus { margin:9px 0 4px; }
+.learning-workflow { margin:3px 0 12px; color:#536b70; }
+.learning-source-path { color:#64797b; font:11px/1.6 Consolas,monospace; overflow-wrap:anywhere; }
+.learning-guide { margin:16px 0 18px; border-block:1px solid var(--line); padding:14px 0; scroll-margin-top:78px; }
+#learning-lesson { scroll-margin-top:78px; }
+.learning-guide-heading, .learning-guide-nav { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+.learning-guide h4 { margin:0; font-size:15px; }
+.learning-step-select { display:flex; align-items:center; gap:10px; margin:12px 0; color:var(--muted); font-size:12px; }
+.learning-step-select select { flex:1; min-width:0; }
+.learning-guide-notes { display:grid; grid-template-columns:max-content minmax(0,1fr); gap:8px 14px; margin:14px 0; font-size:13px; line-height:1.7; }
+.learning-guide-notes dt { color:#286456; font-weight:600; }
+.learning-guide-notes dd { margin:0; overflow-wrap:anywhere; }
+.learning-guide-nav { border-top:1px solid var(--line); padding-top:12px; }
+.learning-line[data-l-source-line] > span { cursor:pointer; }
+.learning-guide-line { display:flex; align-items:baseline; border-left:3px solid #85b6a0; background:#eef5f1; gap:12px; padding:9px 12px; min-width:0; }
+.learning-guide-line span { color:#45695e; font-size:11px; white-space:nowrap; }
+.learning-guide-line pre { flex:1; min-width:0; overflow:auto; color:#1b3e34; background:none; margin:0; padding:0; }
+.learning-guide-line code { font:12px/1.65 Consolas,"Cascadia Mono",monospace; color:inherit; white-space:pre; background:none; }
+.learning-statement-reader { margin-bottom:20px; padding:11px 13px; border:1px solid #ceddd8; border-radius:5px; }
+.learning-statement-reader summary { color:#21594d; cursor:pointer; font-size:13px; font-weight:600; }
+.learning-statement-reader [data-sr-status] { font-size:12px; color:var(--muted); }
+.learning-statement-reader [data-sr-meaning] { margin:10px 0 2px; }
+.learning-source-evidence { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 14px; font-size:13px; }
+.learning-code-tools, .learning-run-tools, .learning-code-page { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.learning-code-tools { margin:12px 0 8px; }
+.learning-code-tools label { display:flex; align-items:center; gap:6px; font-size:12px; }
+.learning-code-tools input[type=number] { width:80px; }
+.learning-code-tools input[type=search] { width:min(200px,100%); }
+.learning-code-tools input, .learning-run-tools input, .learning-run-tools select { padding:7px 10px; }
+#learning-find-status:not(:empty) { display:block; margin-bottom:5px; }
+:is(#learning-code, .learning-local-code) { position:relative; overflow:auto; max-height:440px; background:#142d31; border-radius:5px; padding:8px 0; }
+.learning-line { display:flex; min-width:max-content; color:#e0efed; font:12px/1.75 Consolas,"Cascadia Mono",monospace; }
+.learning-line[aria-current=location] { background:#30504e; color:#fff; }
+.learning-line > span { flex:0 0 5ch; box-sizing:content-box; padding:0 10px; text-align:right; color:#a0bdb9; border-right:1px solid #496360; user-select:none; }
+.learning-line code { font:inherit; color:inherit; background:transparent; padding:0 12px; white-space:pre; tab-size:4; }
+.learning-code-page { margin-top:10px; justify-content:space-between; font-size:11px; color:var(--muted); }
+.learning-run-tools { margin-bottom:14px; }
+.learning-run-tools input { max-width:360px; }
+.learning-run-tools select { width:auto; }
+.learning-run-status { border-block:1px solid var(--line); padding:12px 0; margin-bottom:18px; font-size:13px; display:flex; gap:14px; }
+.learning-run-status span { color:var(--muted); }
+.learning-timeline { padding:0; margin:14px 0 18px; }
+.learning-timeline li { position:relative; list-style:none; margin-left:7px; padding:0 0 15px 19px; border-left:2px solid #bdd8ce; }
+.learning-timeline li:last-child { border-color:transparent; padding-bottom:3px; }
+.learning-timeline li:before { content:""; position:absolute; left:-6px; top:3px; width:10px; height:10px; background:#318875; border-radius:50%; }
+.learning-timeline strong { font-size:13px; }
+.learning-timeline time { color:var(--muted); font:12px/1.6 Consolas,monospace; margin-left:14px; }
+@media(max-width:850px) { .learning-layout { grid-template-columns:1fr; } #learning-module-list { max-height:200px; overflow:auto; } }
+@media(max-width:600px) { .learning-flow { grid-template-columns:1fr; gap:8px; } .learning-flow > span { display:none; } .learning-code-tools input[type=search] { flex:1; min-width:75px; } }

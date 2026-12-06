@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Alpha 本地量化工作台</title>
+<!-- DESKTOP_ASSETS -->
+</head><body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <aside class="sidebar" id="module-sidebar">
+    <button id="module-sidebar-toggle" class="sidebar-toggle" type="button" aria-controls="navigation" aria-expanded="true" title="收起模块栏"><span aria-hidden="true">☰</span><span class="sidebar-toggle-label">收起模块栏</span></button>
+    <a class="brand" href="#codex"><span class="brand-mark">α</span><span>ALPHA<span class="brand-sub">本地量化工作台</span></span></a>
+    <div class="sidebar-caption">工作空间</div>
+    <nav id="navigation" aria-label="主要导航"></nav>
+    <div class="sidebar-foot"><span class="status-dot" id="connection-dot"></span><span id="connection-label">连接本地服务</span><small>研究 · 本地纸面模拟<br>真实券商未连接</small></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div class="breadcrumb">LLM Alpha <span>/</span> <strong id="page-label">总览</strong></div><div class="top-actions"><span class="local-chip">LOCAL · 本机运行</span><span id="server-clock">—</span><button id="module-fullscreen" class="button compact" type="button" aria-controls="main module-sidebar" aria-pressed="false" title="放大当前模块并收起模块栏；按 Esc 或点击展开按钮恢复"><span aria-hidden="true">⛶</span><span id="module-fullscreen-label">模块全屏</span></button><button id="codex-delivery-badge" class="button compact" type="button">开发交付</button><button id="task-monitor" class="button compact" type="button">任务 0</button><button id="refresh" class="button compact" type="button" aria-label="刷新当前页">刷新</button></div></header>
+    <main id="main" tabindex="-1"><div class="loading">正在读取本地系统…</div></main>
+    <footer class="workspace-foot">数据、策略和账户状态均读取本机服务。研究结果、模拟委托与真实成交分别记录。<span id="last-refresh"></span></footer>
+  </div>
+  <div id="notifications" class="notifications" aria-live="polite" aria-atomic="false"></div>
+  <div id="module-layout-status" class="visually-hidden" role="status" aria-live="polite"></div>
+  <dialog id="detail-dialog"><div class="dialog-title"><h2 id="detail-title">详情</h2><button class="button compact" id="close-detail" type="button" aria-label="关闭详情">关闭</button></div><div id="detail-body"></div></dialog>
+</body>
+</html>
+
+

@@ -1,0 +1,6039 @@
+[
+ {
+  "code": "CU",
+  "name": "铜",
+  "group": "有色金属",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "硫化铜矿 → 铜精矿 → 粗铜、阳极铜",
+   "废铜 → 再生精炼"
+  ],
+  "downstream": [
+   "铜杆 → 电线电缆 → 电网",
+   "铜管 → 空调换热器",
+   "铜箔 → 覆铜板"
+  ],
+  "chains": [
+   [
+    "硫化铜矿",
+    "铜精矿",
+    "粗铜、阳极铜",
+    "铜"
+   ],
+   [
+    "废铜",
+    "再生精炼",
+    "铜"
+   ],
+   [
+    "铜",
+    "铜杆",
+    "电线电缆",
+    "电网"
+   ],
+   [
+    "铜",
+    "铜管",
+    "空调换热器"
+   ],
+   [
+    "铜",
+    "铜箔",
+    "覆铜板"
+   ]
+  ],
+  "drivers": [
+   "铜精矿现货加工费下降时矿山是否减产，还是冶炼产能增长？",
+   "现货升水、仓单和铜材订单是否支持需求走强？"
+  ],
+  "regions": [
+   {
+    "stage": "矿山",
+    "areas": [
+     "智利",
+     "刚果（金）",
+     "秘鲁"
+    ]
+   },
+   {
+    "stage": "精炼",
+    "areas": [
+     "中国"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 铜合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/nonferrousmetal/cu_f/"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   },
+   {
+    "title": "国际铜业协会 · 矿山、冶炼及加工设施",
+    "url": "https://copper.com.au/copper-map/"
+   },
+   {
+    "title": "IEA · 铜精矿加工费与冶炼收益",
+    "url": "https://www.iea.org/commentaries/copper-prices-have-hit-record-highs-but-smelters-face-mounting-strategic-pressures/"
+   }
+  ]
+ },
+ {
+  "code": "AL",
+  "name": "铝",
+  "group": "有色金属",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "铝土矿 → 氧化铝",
+   "电力",
+   "预焙阳极"
+  ],
+  "downstream": [
+   "铝棒 → 建筑型材",
+   "铝板带 → 汽车车身",
+   "铝线 → 输电导线"
+  ],
+  "chains": [
+   [
+    "铝土矿",
+    "氧化铝",
+    "铝"
+   ],
+   [
+    "电力",
+    "铝"
+   ],
+   [
+    "预焙阳极",
+    "铝"
+   ],
+   [
+    "铝",
+    "铝棒",
+    "建筑型材"
+   ],
+   [
+    "铝",
+    "铝板带",
+    "汽车车身"
+   ],
+   [
+    "铝",
+    "铝线",
+    "输电导线"
+   ]
+  ],
+  "drivers": [
+   "电解厂限电是否影响出铝量？",
+   "铝锭与铝棒是否同步去库？"
+  ],
+  "regions": [
+   {
+    "stage": "铝土矿",
+    "areas": [
+     "几内亚",
+     "澳大利亚"
+    ]
+   },
+   {
+    "stage": "电解铝",
+    "areas": [
+     "中国新疆",
+     "山东",
+     "云南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 铝合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/nonferrousmetal/al_f/"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "AO",
+  "name": "氧化铝",
+  "group": "有色金属",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "铝土矿",
+   "烧碱",
+   "蒸汽"
+  ],
+  "downstream": [
+   "电解铝 → 铝加工材",
+   "耐火与陶瓷材料"
+  ],
+  "chains": [
+   [
+    "铝土矿",
+    "氧化铝"
+   ],
+   [
+    "烧碱",
+    "氧化铝"
+   ],
+   [
+    "蒸汽",
+    "氧化铝"
+   ],
+   [
+    "氧化铝",
+    "电解铝",
+    "铝加工材"
+   ],
+   [
+    "氧化铝",
+    "耐火与陶瓷材料"
+   ]
+  ],
+  "drivers": [
+   "进口矿到港量和品位是否变化？",
+   "氧化铝复产与电解铝投产哪端更快？"
+  ],
+  "regions": [
+   {
+    "stage": "铝土矿",
+    "areas": [
+     "几内亚",
+     "澳大利亚"
+    ]
+   },
+   {
+    "stage": "氧化铝精炼",
+    "areas": [
+     "中国山东",
+     "山西",
+     "广西"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 氧化铝合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/nonferrousmetal/ao_f/"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "AD",
+  "name": "铸造铝合金",
+  "group": "有色金属",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "废铝 → 分选熔炼",
+   "原铝",
+   "工业硅"
+  ],
+  "downstream": [
+   "铝合金压铸件 → 汽车壳体",
+   "家电结构件"
+  ],
+  "chains": [
+   [
+    "废铝",
+    "分选熔炼",
+    "铸造铝合金"
+   ],
+   [
+    "原铝",
+    "铸造铝合金"
+   ],
+   [
+    "工业硅",
+    "铸造铝合金"
+   ],
+   [
+    "铸造铝合金",
+    "铝合金压铸件",
+    "汽车壳体"
+   ],
+   [
+    "铸造铝合金",
+    "家电结构件"
+   ]
+  ],
+  "drivers": [
+   "废铝回收价差是否压缩熔炼利润？",
+   "压铸厂汽车件排产是否增加？"
+  ],
+  "regions": [
+   {
+    "stage": "再生铝熔铸",
+    "areas": [
+     "中国长三角",
+     "珠三角"
+    ]
+   },
+   {
+    "stage": "压铸加工",
+    "areas": [
+     "中国汽车零部件产业集群"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 铸造铝合金合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/nonferrousmetal/ad_f/"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "ZN",
+  "name": "锌",
+  "group": "有色金属",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "铅锌矿 → 锌精矿",
+   "再生锌原料"
+  ],
+  "downstream": [
+   "镀锌板 → 汽车与建筑",
+   "压铸锌合金",
+   "氧化锌 → 橡胶助剂"
+  ],
+  "chains": [
+   [
+    "铅锌矿",
+    "锌精矿",
+    "锌"
+   ],
+   [
+    "再生锌原料",
+    "锌"
+   ],
+   [
+    "锌",
+    "镀锌板",
+    "汽车与建筑"
+   ],
+   [
+    "锌",
+    "压铸锌合金"
+   ],
+   [
+    "锌",
+    "氧化锌",
+    "橡胶助剂"
+   ]
+  ],
+  "drivers": [
+   "矿端供应是否压低冶炼加工费？",
+   "镀锌厂开工与成品库存是否吻合？"
+  ],
+  "regions": [
+   {
+    "stage": "矿山",
+    "areas": [
+     "中国",
+     "秘鲁",
+     "澳大利亚"
+    ]
+   },
+   {
+    "stage": "冶炼",
+    "areas": [
+     "中国湖南",
+     "云南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 锌合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/nonferrousmetal/zn_f/"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "PB",
+  "name": "铅",
+  "group": "有色金属",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "铅精矿",
+   "废铅蓄电池 → 再生铅"
+  ],
+  "downstream": [
+   "铅蓄电池 → 汽车启动与备用电源",
+   "铅合金"
+  ],
+  "chains": [
+   [
+    "铅精矿",
+    "铅"
+   ],
+   [
+    "废铅蓄电池",
+    "再生铅",
+    "铅"
+   ],
+   [
+    "铅",
+    "铅蓄电池",
+    "汽车启动与备用电源"
+   ],
+   [
+    "铅",
+    "铅合金"
+   ]
+  ],
+  "drivers": [
+   "废电池回收价与再生铅开工是否变化？",
+   "电池替换旺季是否带来补库？"
+  ],
+  "regions": [
+   {
+    "stage": "铅矿",
+    "areas": [
+     "中国",
+     "澳大利亚"
+    ]
+   },
+   {
+    "stage": "原生与再生铅冶炼",
+    "areas": [
+     "中国河南",
+     "安徽"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 铅合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/nonferrousmetal/pb_f/"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "NI",
+  "name": "镍",
+  "group": "有色金属",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "硫化镍矿 → 高冰镍",
+   "红土镍矿 → 湿法中间品",
+   "再生镍"
+  ],
+  "downstream": [
+   "镍基合金 → 航空及耐蚀部件",
+   "硫酸镍 → 三元前驱体",
+   "不锈钢合金配料"
+  ],
+  "chains": [
+   [
+    "硫化镍矿",
+    "高冰镍",
+    "镍"
+   ],
+   [
+    "红土镍矿",
+    "湿法中间品",
+    "镍"
+   ],
+   [
+    "再生镍",
+    "镍"
+   ],
+   [
+    "镍",
+    "镍基合金",
+    "航空及耐蚀部件"
+   ],
+   [
+    "镍",
+    "硫酸镍",
+    "三元前驱体"
+   ],
+   [
+    "镍",
+    "不锈钢合金配料"
+   ]
+  ],
+  "drivers": [
+   "可交割一级镍库存是否收紧？",
+   "镍铁、中间品与精炼镍是否出现分化？"
+  ],
+  "regions": [
+   {
+    "stage": "镍矿",
+    "areas": [
+     "印度尼西亚",
+     "菲律宾"
+    ]
+   },
+   {
+    "stage": "镍加工",
+    "areas": [
+     "印度尼西亚",
+     "中国"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 镍合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/nonferrousmetal/ni_f/"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "SN",
+  "name": "锡",
+  "group": "有色金属",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "锡矿 → 锡精矿",
+   "含锡废料 → 再生冶炼"
+  ],
+  "downstream": [
+   "锡焊料 → 电子组装",
+   "镀锡板 → 食品罐",
+   "锡化工品"
+  ],
+  "chains": [
+   [
+    "锡矿",
+    "锡精矿",
+    "锡"
+   ],
+   [
+    "含锡废料",
+    "再生冶炼",
+    "锡"
+   ],
+   [
+    "锡",
+    "锡焊料",
+    "电子组装"
+   ],
+   [
+    "锡",
+    "镀锡板",
+    "食品罐"
+   ],
+   [
+    "锡",
+    "锡化工品"
+   ]
+  ],
+  "drivers": [
+   "矿区停复产及出口是否改变精矿到货？",
+   "电子焊料订单是否同步改善？"
+  ],
+  "regions": [
+   {
+    "stage": "锡矿",
+    "areas": [
+     "中国",
+     "印度尼西亚",
+     "缅甸"
+    ]
+   },
+   {
+    "stage": "冶炼",
+    "areas": [
+     "中国云南",
+     "江西",
+     "印度尼西亚"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 锡合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/nonferrousmetal/sn_f/"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "AU",
+  "name": "黄金",
+  "group": "贵金属",
+  "unit": "元/克",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "金矿 → 金精矿或合质金",
+   "旧金首饰 → 回收精炼"
+  ],
+  "downstream": [
+   "金条金币",
+   "首饰加工",
+   "电子连接材料"
+  ],
+  "chains": [
+   [
+    "金矿",
+    "金精矿或合质金",
+    "黄金"
+   ],
+   [
+    "旧金首饰",
+    "回收精炼",
+    "黄金"
+   ],
+   [
+    "黄金",
+    "金条金币"
+   ],
+   [
+    "黄金",
+    "首饰加工"
+   ],
+   [
+    "黄金",
+    "电子连接材料"
+   ]
+  ],
+  "drivers": [
+   "实际利率和美元是否同向解释金价？",
+   "央行购金和投资资金流是否确认？"
+  ],
+  "regions": [
+   {
+    "stage": "矿山",
+    "areas": [
+     "中国",
+     "俄罗斯",
+     "澳大利亚"
+    ]
+   },
+   {
+    "stage": "首饰与投资消费",
+    "areas": [
+     "中国",
+     "印度"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 黄金合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/ferrousandpreciousmetal/au_f/"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   },
+   {
+    "title": "USGS · 2026 矿产摘要黄金分册",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gold.pdf"
+   }
+  ]
+ },
+ {
+  "code": "AG",
+  "name": "白银",
+  "group": "贵金属",
+  "unit": "元/千克",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "银矿",
+   "铅锌铜矿 → 伴生银回收",
+   "废银回收"
+  ],
+  "downstream": [
+   "光伏银浆 → 电池片",
+   "导电触点",
+   "银饰投资银条"
+  ],
+  "chains": [
+   [
+    "银矿",
+    "白银"
+   ],
+   [
+    "铅锌铜矿",
+    "伴生银回收",
+    "白银"
+   ],
+   [
+    "废银回收",
+    "白银"
+   ],
+   [
+    "白银",
+    "光伏银浆",
+    "电池片"
+   ],
+   [
+    "白银",
+    "导电触点"
+   ],
+   [
+    "白银",
+    "银饰投资银条"
+   ]
+  ],
+  "drivers": [
+   "光伏用银量与单片减银是否相抵？",
+   "金银比和实物库存是否支持贵金属驱动？"
+  ],
+  "regions": [
+   {
+    "stage": "矿山",
+    "areas": [
+     "墨西哥",
+     "中国",
+     "秘鲁"
+    ]
+   },
+   {
+    "stage": "光伏银浆与电子加工",
+    "areas": [
+     "中国"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 白银合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/ferrousandpreciousmetal/ag_f/"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "SS",
+  "name": "不锈钢",
+  "group": "黑色金属",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "镍铁",
+   "高碳铬铁",
+   "废不锈钢 → 炼钢热轧"
+  ],
+  "downstream": [
+   "冷轧不锈钢板 → 厨电器皿",
+   "不锈钢管 → 化工装备"
+  ],
+  "chains": [
+   [
+    "镍铁",
+    "不锈钢"
+   ],
+   [
+    "高碳铬铁",
+    "不锈钢"
+   ],
+   [
+    "废不锈钢",
+    "炼钢热轧",
+    "不锈钢"
+   ],
+   [
+    "不锈钢",
+    "冷轧不锈钢板",
+    "厨电器皿"
+   ],
+   [
+    "不锈钢",
+    "不锈钢管",
+    "化工装备"
+   ]
+  ],
+  "drivers": [
+   "镍铁和铬铁采购价是否推高钢厂成本？",
+   "无锡和佛山库存是否跟随订单变化？"
+  ],
+  "regions": [
+   {
+    "stage": "镍铁与粗钢",
+    "areas": [
+     "印度尼西亚",
+     "中国"
+    ]
+   },
+   {
+    "stage": "冷轧加工",
+    "areas": [
+     "中国福建",
+     "江苏",
+     "广东"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 不锈钢合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/ferrousandpreciousmetal/ss_f/"
+   },
+   {
+    "title": "世界钢铁协会 2026 年钢铁统计",
+    "url": "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/"
+   },
+   {
+    "title": "世界不锈钢协会 · 2025 年不锈钢粗钢产量",
+    "url": "https://worldstainless.org/media/press-releases/stainless-steel-melt-shop-production-increases-by-2-1-in-2025/"
+   }
+  ]
+ },
+ {
+  "code": "RB",
+  "name": "螺纹钢",
+  "group": "黑色金属",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "铁矿石、焦炭 → 铁水 → 钢坯",
+   "废钢 → 电炉钢坯"
+  ],
+  "downstream": [
+   "建筑钢筋 → 混凝土构件",
+   "桥梁与道路工程"
+  ],
+  "chains": [
+   [
+    "铁矿石、焦炭",
+    "铁水",
+    "钢坯",
+    "螺纹钢"
+   ],
+   [
+    "废钢",
+    "电炉钢坯",
+    "螺纹钢"
+   ],
+   [
+    "螺纹钢",
+    "建筑钢筋",
+    "混凝土构件"
+   ],
+   [
+    "螺纹钢",
+    "桥梁与道路工程"
+   ]
+  ],
+  "drivers": [
+   "工地采购与建材库存是否印证需求？",
+   "钢厂减产及废钢成本如何改变供给？"
+  ],
+  "regions": [
+   {
+    "stage": "炼钢轧制",
+    "areas": [
+     "中国河北",
+     "江苏",
+     "山东"
+    ]
+   },
+   {
+    "stage": "工地需求",
+    "areas": [
+     "中国城市建筑与基建项目"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 螺纹钢合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/ferrousandpreciousmetal/rb_f/"
+   },
+   {
+    "title": "世界钢铁协会 2026 年钢铁统计",
+    "url": "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/"
+   },
+   {
+    "title": "中国钢铁工业协会 · 2025 年国内分品种钢材产量",
+    "url": "https://www.chinaisa.org.cn/gxportal/xfpt/portal/viewArticleById?params=%7B%22articleId%22%3A%2236f73f5f4a4573047d40e40aab66ab4b31e9589f0ca195a5375dc07bc93feaf7%22%2C%22columnId%22%3A%22a873c2e67b26b4a2d8313da769f6e106abc9a1ff04b7f1a50674dfa47cf91a7b%22%7D"
+   }
+  ]
+ },
+ {
+  "code": "HC",
+  "name": "热轧卷板",
+  "group": "黑色金属",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "铁矿石、焦炭 → 铁水 → 板坯",
+   "废钢"
+  ],
+  "downstream": [
+   "冷轧镀锌板 → 汽车家电",
+   "焊管 → 钢结构"
+  ],
+  "chains": [
+   [
+    "铁矿石、焦炭",
+    "铁水",
+    "板坯",
+    "热轧卷板"
+   ],
+   [
+    "废钢",
+    "热轧卷板"
+   ],
+   [
+    "热轧卷板",
+    "冷轧镀锌板",
+    "汽车家电"
+   ],
+   [
+    "热轧卷板",
+    "焊管",
+    "钢结构"
+   ]
+  ],
+  "drivers": [
+   "热轧产线检修是否造成供给收缩？",
+   "卷螺价差和制造业钢材订单是否扩大？"
+  ],
+  "regions": [
+   {
+    "stage": "炼钢热轧",
+    "areas": [
+     "中国河北",
+     "江苏",
+     "山东"
+    ]
+   },
+   {
+    "stage": "板材加工",
+    "areas": [
+     "中国长三角",
+     "珠三角"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 热轧卷板合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/ferrousandpreciousmetal/hc_f/"
+   },
+   {
+    "title": "世界钢铁协会 2026 年钢铁统计",
+    "url": "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/"
+   },
+   {
+    "title": "中国钢铁工业协会 · 2025 年国内分品种钢材产量",
+    "url": "https://www.chinaisa.org.cn/gxportal/xfpt/portal/viewArticleById?params=%7B%22articleId%22%3A%2236f73f5f4a4573047d40e40aab66ab4b31e9589f0ca195a5375dc07bc93feaf7%22%2C%22columnId%22%3A%22a873c2e67b26b4a2d8313da769f6e106abc9a1ff04b7f1a50674dfa47cf91a7b%22%7D"
+   }
+  ]
+ },
+ {
+  "code": "WR",
+  "name": "线材",
+  "group": "黑色金属",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "铁水或废钢 → 钢坯"
+  ],
+  "downstream": [
+   "拉丝 → 钢丝网与钉件",
+   "建筑用盘条"
+  ],
+  "chains": [
+   [
+    "铁水或废钢",
+    "钢坯",
+    "线材"
+   ],
+   [
+    "线材",
+    "拉丝",
+    "钢丝网与钉件"
+   ],
+   [
+    "线材",
+    "建筑用盘条"
+   ]
+  ],
+  "drivers": [
+   "盘条排产与建材成交是否变化？",
+   "合约有无实际成交可供判断？"
+  ],
+  "regions": [
+   {
+    "stage": "盘条轧制",
+    "areas": [
+     "中国河北",
+     "江苏"
+    ]
+   },
+   {
+    "stage": "拉丝制品加工",
+    "areas": [
+     "中国华东",
+     "华北"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 线材合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/ferrousandpreciousmetal/wr_f/"
+   },
+   {
+    "title": "世界钢铁协会 2026 年钢铁统计",
+    "url": "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/"
+   },
+   {
+    "title": "中国钢铁工业协会 · 2025 年国内分品种钢材产量",
+    "url": "https://www.chinaisa.org.cn/gxportal/xfpt/portal/viewArticleById?params=%7B%22articleId%22%3A%2236f73f5f4a4573047d40e40aab66ab4b31e9589f0ca195a5375dc07bc93feaf7%22%2C%22columnId%22%3A%22a873c2e67b26b4a2d8313da769f6e106abc9a1ff04b7f1a50674dfa47cf91a7b%22%7D"
+   }
+  ]
+ },
+ {
+  "code": "BU",
+  "name": "石油沥青",
+  "group": "能源",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "重质原油 → 常减压渣油"
+  ],
+  "downstream": [
+   "沥青混合料 → 道路铺装",
+   "防水卷材"
+  ],
+  "chains": [
+   [
+    "重质原油",
+    "常减压渣油",
+    "石油沥青"
+   ],
+   [
+    "石油沥青",
+    "沥青混合料",
+    "道路铺装"
+   ],
+   [
+    "石油沥青",
+    "防水卷材"
+   ]
+  ],
+  "drivers": [
+   "适炼重油到港是否受阻？",
+   "降雨、道路开工和炼厂库存是否同向？"
+  ],
+  "regions": [
+   {
+    "stage": "炼制",
+    "areas": [
+     "中国山东",
+     "长三角"
+    ]
+   },
+   {
+    "stage": "路面铺设",
+    "areas": [
+     "中国公路工程区域"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 石油沥青合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/energyandchemical/bu_f/"
+   },
+   {
+    "title": "EIA 国际能源数据 · 能源生产与贸易",
+    "url": "https://www.eia.gov/international/data/"
+   }
+  ]
+ },
+ {
+  "code": "FU",
+  "name": "燃料油",
+  "group": "能源",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "重质原油 → 炼厂渣油",
+   "船燃调和组分"
+  ],
+  "downstream": [
+   "高硫船燃 → 配脱硫装置船舶",
+   "炼化原料",
+   "发电燃料"
+  ],
+  "chains": [
+   [
+    "重质原油",
+    "炼厂渣油",
+    "燃料油"
+   ],
+   [
+    "船燃调和组分",
+    "燃料油"
+   ],
+   [
+    "燃料油",
+    "高硫船燃",
+    "配脱硫装置船舶"
+   ],
+   [
+    "燃料油",
+    "炼化原料"
+   ],
+   [
+    "燃料油",
+    "发电燃料"
+   ]
+  ],
+  "drivers": [
+   "高低硫价差和船舶加注需求是否扩大？",
+   "炼厂重质馏分供应是否变化？"
+  ],
+  "regions": [
+   {
+    "stage": "炼厂残渣油",
+    "areas": [
+     "中东",
+     "俄罗斯"
+    ]
+   },
+   {
+    "stage": "现货船燃枢纽",
+    "areas": [
+     "新加坡",
+     "富查伊拉"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 燃料油合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/energyandchemical/fu_f/"
+   },
+   {
+    "title": "EIA 国际能源数据 · 能源生产与贸易",
+    "url": "https://www.eia.gov/international/data/"
+   }
+  ]
+ },
+ {
+  "code": "RU",
+  "name": "天然橡胶",
+  "group": "橡胶",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "橡胶树 → 胶乳或凝胶 → 制胶"
+  ],
+  "downstream": [
+   "轮胎 → 车辆配套与替换",
+   "胶带与减震件"
+  ],
+  "chains": [
+   [
+    "橡胶树",
+    "胶乳或凝胶",
+    "制胶",
+    "天然橡胶"
+   ],
+   [
+    "天然橡胶",
+    "轮胎",
+    "车辆配套与替换"
+   ],
+   [
+    "天然橡胶",
+    "胶带与减震件"
+   ]
+  ],
+  "drivers": [
+   "降雨和停割期是否改变原料收购量？",
+   "轮胎厂开工与交割品库存是否确认？"
+  ],
+  "regions": [
+   {
+    "stage": "割胶",
+    "areas": [
+     "泰国",
+     "印度尼西亚",
+     "越南"
+    ]
+   },
+   {
+    "stage": "国内割胶与加工",
+    "areas": [
+     "云南",
+     "海南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 天然橡胶合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/energyandchemical/ru_f/"
+   },
+   {
+    "title": "FAOSTAT · 作物和畜产品生产统计",
+    "url": "https://www.fao.org/faostat/en/#data/QCL"
+   }
+  ]
+ },
+ {
+  "code": "BR",
+  "name": "丁二烯橡胶",
+  "group": "橡胶",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "石脑油裂解 → 碳四馏分 → 丁二烯"
+  ],
+  "downstream": [
+   "轮胎胎面与胎侧",
+   "橡胶制品"
+  ],
+  "chains": [
+   [
+    "石脑油裂解",
+    "碳四馏分",
+    "丁二烯",
+    "丁二烯橡胶"
+   ],
+   [
+    "丁二烯橡胶",
+    "轮胎胎面与胎侧"
+   ],
+   [
+    "丁二烯橡胶",
+    "橡胶制品"
+   ]
+  ],
+  "drivers": [
+   "丁二烯供应和顺丁装置负荷哪端先变？",
+   "轮胎厂排产及天然橡胶替代价差如何？"
+  ],
+  "regions": [
+   {
+    "stage": "丁二烯与顺丁橡胶生产",
+    "areas": [
+     "中国华东",
+     "东北"
+    ]
+   },
+   {
+    "stage": "轮胎加工",
+    "areas": [
+     "中国山东"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 丁二烯橡胶合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/energyandchemical/br_f/"
+   },
+   {
+    "title": "欧盟联合研究中心 · 大宗有机化工原料及工艺",
+    "url": "https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/JRC109279_LVOC_Bref.pdf"
+   }
+  ]
+ },
+ {
+  "code": "SP",
+  "name": "纸浆",
+  "group": "林纸与木材",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "针叶林木材 → 木片 → 漂白硫酸盐制浆"
+  ],
+  "downstream": [
+   "生活用纸",
+   "文化纸 → 出版印刷",
+   "特种纸"
+  ],
+  "chains": [
+   [
+    "针叶林木材",
+    "木片",
+    "漂白硫酸盐制浆",
+    "纸浆"
+   ],
+   [
+    "纸浆",
+    "生活用纸"
+   ],
+   [
+    "纸浆",
+    "文化纸",
+    "出版印刷"
+   ],
+   [
+    "纸浆",
+    "特种纸"
+   ]
+  ],
+  "drivers": [
+   "浆厂检修和海运是否影响进口到港？",
+   "针阔叶浆价差与纸厂开工如何变化？"
+  ],
+  "regions": [
+   {
+    "stage": "针叶浆产销",
+    "areas": [
+     "加拿大",
+     "芬兰",
+     "瑞典",
+     "智利"
+    ]
+   },
+   {
+    "stage": "造纸需求",
+    "areas": [
+     "中国沿海纸厂"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 纸浆合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/energyandchemical/sp_f/"
+   },
+   {
+    "title": "FAO 林产品生产与贸易统计",
+    "url": "https://www.fao.org/forestry/statistics/en/"
+   },
+   {
+    "title": "FAOSTAT · 分国林产品产量",
+    "url": "https://www.fao.org/faostat/en/#data/FO"
+   },
+   {
+    "title": "FAO · 纸浆及纸品分项调查",
+    "url": "https://bulks-faostat.fao.org/production/Forestry_Pulp_Paper_Survey_E_All_Data_(Normalized).zip"
+   }
+  ]
+ },
+ {
+  "code": "OP",
+  "name": "胶版印刷纸",
+  "group": "林纸与木材",
+  "unit": "元/吨",
+  "exchange": "SHFE",
+  "exchange_name": "上海期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "针叶浆、阔叶浆 → 配浆",
+   "填料与能源"
+  ],
+  "downstream": [
+   "教材印刷",
+   "书刊与商业印刷"
+  ],
+  "chains": [
+   [
+    "针叶浆、阔叶浆",
+    "配浆",
+    "胶版印刷纸"
+   ],
+   [
+    "填料与能源",
+    "胶版印刷纸"
+   ],
+   [
+    "胶版印刷纸",
+    "教材印刷"
+   ],
+   [
+    "胶版印刷纸",
+    "书刊与商业印刷"
+   ]
+  ],
+  "drivers": [
+   "教材招标和纸厂交货是否出现季节性变化？",
+   "限产与纸浆成本是否推高成纸报价？"
+  ],
+  "regions": [
+   {
+    "stage": "文化纸生产",
+    "areas": [
+     "中国山东",
+     "江苏"
+    ]
+   },
+   {
+    "stage": "出版印刷",
+    "areas": [
+     "中国华东",
+     "华南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海期货交易所 · 胶版印刷纸合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/energyandchemical/op_f/"
+   },
+   {
+    "title": "FAO 林产品生产与贸易统计",
+    "url": "https://www.fao.org/forestry/statistics/en/"
+   },
+   {
+    "title": "上期所合并日报",
+    "url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261127.dat"
+   },
+   {
+    "title": "上期所瓦楞原纸上市通知",
+    "url": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834270.html"
+   },
+   {
+    "title": "FAOSTAT · 分国林产品产量",
+    "url": "https://www.fao.org/faostat/en/#data/FO"
+   },
+   {
+    "title": "FAO · 纸浆及纸品分项调查",
+    "url": "https://bulks-faostat.fao.org/production/Forestry_Pulp_Paper_Survey_E_All_Data_(Normalized).zip"
+   }
+  ]
+ },
+ {
+  "code": "BC",
+  "name": "国际铜",
+  "group": "有色金属",
+  "unit": "元/吨",
+  "exchange": "INE",
+  "exchange_name": "上海国际能源交易中心",
+  "kind": "physical",
+  "upstream": [
+   "铜精矿 → 冶炼精炼",
+   "回收铜 → 再生精炼"
+  ],
+  "downstream": [
+   "保税阴极铜 → 进口清关 → 铜杆电缆",
+   "转口贸易"
+  ],
+  "chains": [
+   [
+    "铜精矿",
+    "冶炼精炼",
+    "国际铜"
+   ],
+   [
+    "回收铜",
+    "再生精炼",
+    "国际铜"
+   ],
+   [
+    "国际铜",
+    "保税阴极铜",
+    "进口清关",
+    "铜杆电缆"
+   ],
+   [
+    "国际铜",
+    "转口贸易"
+   ]
+  ],
+  "drivers": [
+   "内外盘价差扣除汇率税费后是否支持进口？",
+   "保税库存与境内升水是否分化？"
+  ],
+  "regions": [
+   {
+    "stage": "矿山",
+    "areas": [
+     "智利",
+     "刚果（金）",
+     "秘鲁"
+    ]
+   },
+   {
+    "stage": "保税铜贸易",
+    "areas": [
+     "中国沿海保税区"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海国际能源交易中心 · 国际铜合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/metal/nonferrousmetal/bc_f/"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "SC",
+  "name": "原油",
+  "group": "能源",
+  "unit": "元/桶",
+  "exchange": "INE",
+  "exchange_name": "上海国际能源交易中心",
+  "kind": "physical",
+  "upstream": [
+   "油田开发 → 原油开采",
+   "输油管道与油轮"
+  ],
+  "downstream": [
+   "炼厂 → 汽柴油及航煤",
+   "石脑油 → 烯烃与芳烃",
+   "渣油 → 沥青与燃料油"
+  ],
+  "chains": [
+   [
+    "油田开发",
+    "原油开采",
+    "原油"
+   ],
+   [
+    "输油管道与油轮",
+    "原油"
+   ],
+   [
+    "原油",
+    "炼厂",
+    "汽柴油及航煤"
+   ],
+   [
+    "原油",
+    "石脑油",
+    "烯烃与芳烃"
+   ],
+   [
+    "原油",
+    "渣油",
+    "沥青与燃料油"
+   ]
+  ],
+  "drivers": [
+   "产油国装船与供应计划是否兑现？",
+   "炼厂加工量、原油库存与区域运费如何变化？"
+  ],
+  "regions": [
+   {
+    "stage": "中质含硫原油供应",
+    "areas": [
+     "中东海湾",
+     "中国"
+    ]
+   },
+   {
+    "stage": "炼化需求",
+    "areas": [
+     "中国沿海炼厂"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海国际能源交易中心 · 原油合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/energyandchemical/sc_f/"
+   },
+   {
+    "title": "EIA 国际能源数据 · 能源生产与贸易",
+    "url": "https://www.eia.gov/international/data/"
+   },
+   {
+    "title": "EIA · 美国原油按 API 度采集范围的变更",
+    "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/mer_A_FULL.pdf"
+   },
+   {
+    "title": "能源中心日报",
+    "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261127.dat"
+   },
+   {
+    "title": "EIA · 2025 年各国原油及井口凝析油产量",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67844"
+   }
+  ]
+ },
+ {
+  "code": "LU",
+  "name": "低硫燃料油",
+  "group": "能源",
+  "unit": "元/吨",
+  "exchange": "INE",
+  "exchange_name": "上海国际能源交易中心",
+  "kind": "physical",
+  "upstream": [
+   "低硫原油 → 炼厂馏分",
+   "低硫调和料"
+  ],
+  "downstream": [
+   "合规船用低硫燃油 → 远洋船舶加注"
+  ],
+  "chains": [
+   [
+    "低硫原油",
+    "炼厂馏分",
+    "低硫燃料油"
+   ],
+   [
+    "低硫调和料",
+    "低硫燃料油"
+   ],
+   [
+    "低硫燃料油",
+    "合规船用低硫燃油",
+    "远洋船舶加注"
+   ]
+  ],
+  "drivers": [
+   "低硫调和组分是否紧张？",
+   "舟山和新加坡船燃销量及高低硫价差如何？"
+  ],
+  "regions": [
+   {
+    "stage": "炼制与调和",
+    "areas": [
+     "新加坡",
+     "中国沿海"
+    ]
+   },
+   {
+    "stage": "船舶加注",
+    "areas": [
+     "新加坡",
+     "舟山"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海国际能源交易中心 · 低硫燃料油合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/energyandchemical/lu_f/"
+   },
+   {
+    "title": "EIA 国际能源数据 · 能源生产与贸易",
+    "url": "https://www.eia.gov/international/data/"
+   }
+  ]
+ },
+ {
+  "code": "NR",
+  "name": "20号胶",
+  "group": "橡胶",
+  "unit": "元/吨",
+  "exchange": "INE",
+  "exchange_name": "上海国际能源交易中心",
+  "kind": "physical",
+  "upstream": [
+   "橡胶树 → 杯胶 → 技术分级标准胶"
+  ],
+  "downstream": [
+   "轮胎胎体与胎面 → 卡客车轮胎",
+   "保税橡胶贸易"
+  ],
+  "chains": [
+   [
+    "橡胶树",
+    "杯胶",
+    "技术分级标准胶",
+    "20号胶"
+   ],
+   [
+    "20号胶",
+    "轮胎胎体与胎面",
+    "卡客车轮胎"
+   ],
+   [
+    "20号胶",
+    "保税橡胶贸易"
+   ]
+  ],
+  "drivers": [
+   "东南亚杯胶价格与装船是否一致？",
+   "轮胎出口及保税区库存是否变化？"
+  ],
+  "regions": [
+   {
+    "stage": "标胶生产",
+    "areas": [
+     "泰国",
+     "印度尼西亚",
+     "马来西亚"
+    ]
+   },
+   {
+    "stage": "轮胎制造",
+    "areas": [
+     "中国",
+     "东南亚"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海国际能源交易中心 · 20号胶合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/energyandchemical/nr_f/"
+   },
+   {
+    "title": "FAOSTAT · 作物和畜产品生产统计",
+    "url": "https://www.fao.org/faostat/en/#data/QCL"
+   }
+  ]
+ },
+ {
+  "code": "EC",
+  "name": "集运指数（欧线）",
+  "group": "航运",
+  "unit": "点",
+  "exchange": "INE",
+  "exchange_name": "上海国际能源交易中心",
+  "kind": "freight_index",
+  "upstream": [
+   "集装箱舱位",
+   "班轮投放与停航",
+   "上海出口订舱需求"
+  ],
+  "downstream": [
+   "欧线结算运价 → 出口商海运成本",
+   "班轮公司航线收入"
+  ],
+  "chains": [
+   [
+    "集装箱舱位",
+    "集运指数（欧线）"
+   ],
+   [
+    "班轮投放与停航",
+    "集运指数（欧线）"
+   ],
+   [
+    "上海出口订舱需求",
+    "集运指数（欧线）"
+   ],
+   [
+    "集运指数（欧线）",
+    "欧线结算运价",
+    "出口商海运成本"
+   ],
+   [
+    "集运指数（欧线）",
+    "班轮公司航线收入"
+   ]
+  ],
+  "drivers": [
+   "即期订舱上涨是否进入结算运价指数？",
+   "绕航、空班和新增运力是否改变有效舱位？"
+  ],
+  "regions": [
+   {
+    "stage": "指数起运地",
+    "areas": [
+     "中国上海"
+    ]
+   },
+   {
+    "stage": "航线目的地区",
+    "areas": [
+     "欧洲基本港"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "上海国际能源交易中心 · 集运指数（欧线）合约及上市资料",
+    "url": "https://www.shfe.com.cn/products/futures/index_f/ec_f/"
+   },
+   {
+    "title": "上海航运交易所 · 欧线结算运价指数编制公告",
+    "url": "https://www.sse.sh.cn/cninfo/notice/index/202606/t20260617_1476080.jsp"
+   }
+  ]
+ },
+ {
+  "code": "A",
+  "name": "黄大豆1号",
+  "group": "油脂油料",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "非转基因大豆播种 → 收获分级"
+  ],
+  "downstream": [
+   "豆腐与豆制品",
+   "豆浆与食品蛋白"
+  ],
+  "chains": [
+   [
+    "非转基因大豆播种",
+    "收获分级",
+    "黄大豆1号"
+   ],
+   [
+    "黄大豆1号",
+    "豆腐与豆制品"
+   ],
+   [
+    "黄大豆1号",
+    "豆浆与食品蛋白"
+   ]
+  ],
+  "drivers": [
+   "东北收购与蛋白品质升贴水是否走强？",
+   "食用豆订单是否消化新粮？"
+  ],
+  "regions": [
+   {
+    "stage": "国产非转基因豆种植",
+    "areas": [
+     "黑龙江",
+     "内蒙古"
+    ]
+   },
+   {
+    "stage": "食用豆加工",
+    "areas": [
+     "中国东北",
+     "华东"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 黄大豆1号合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487124/487128/1391009/index.html"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "黑龙江省统计局 · 2024 年全省大豆产量",
+    "url": "https://tjj.hlj.gov.cn/tjj/c106779/202504/c00_31830865.shtml"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "B",
+  "name": "黄大豆2号",
+  "group": "油脂油料",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "大豆播种收获 → 出口装船",
+   "海运与进口清关"
+  ],
+  "downstream": [
+   "油厂压榨 → 豆粕与豆油"
+  ],
+  "chains": [
+   [
+    "大豆播种收获",
+    "出口装船",
+    "黄大豆2号"
+   ],
+   [
+    "海运与进口清关",
+    "黄大豆2号"
+   ],
+   [
+    "黄大豆2号",
+    "油厂压榨",
+    "豆粕与豆油"
+   ]
+  ],
+  "drivers": [
+   "南美及美国产量预估和船期是否变化？",
+   "人民币到岸成本与压榨利润是否支持买船？"
+  ],
+  "regions": [
+   {
+    "stage": "大豆种植出口",
+    "areas": [
+     "巴西",
+     "美国",
+     "阿根廷"
+    ]
+   },
+   {
+    "stage": "压榨",
+    "areas": [
+     "中国沿海"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 黄大豆2号合约及上市资料",
+    "url": "https://www.dce.com.cn/dce/channel/list/121.html"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "M",
+  "name": "豆粕",
+  "group": "饲料养殖",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "大豆 → 油厂压榨脱油"
+  ],
+  "downstream": [
+   "配合饲料 → 生猪与禽类养殖",
+   "水产饲料"
+  ],
+  "chains": [
+   [
+    "大豆",
+    "油厂压榨脱油",
+    "豆粕"
+   ],
+   [
+    "豆粕",
+    "配合饲料",
+    "生猪与禽类养殖"
+   ],
+   [
+    "豆粕",
+    "水产饲料"
+   ]
+  ],
+  "drivers": [
+   "进口豆到港能否维持油厂开机？",
+   "饲料厂提货、配方替代和粕库存如何？"
+  ],
+  "regions": [
+   {
+    "stage": "原豆供应",
+    "areas": [
+     "巴西",
+     "美国"
+    ]
+   },
+   {
+    "stage": "压榨",
+    "areas": [
+     "中国山东",
+     "江苏",
+     "广东"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 豆粕合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487180/487184/1391326/index.html"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "Y",
+  "name": "豆油",
+  "group": "油脂油料",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "大豆 → 压榨 → 毛豆油 → 精炼"
+  ],
+  "downstream": [
+   "食用调和油",
+   "食品加工",
+   "生物燃料"
+  ],
+  "chains": [
+   [
+    "大豆",
+    "压榨",
+    "毛豆油",
+    "精炼",
+    "豆油"
+   ],
+   [
+    "豆油",
+    "食用调和油"
+   ],
+   [
+    "豆油",
+    "食品加工"
+   ],
+   [
+    "豆油",
+    "生物燃料"
+   ]
+  ],
+  "drivers": [
+   "油粕联产利润是否改变开机？",
+   "食用油备货与生柴需求谁主导库存？"
+  ],
+  "regions": [
+   {
+    "stage": "大豆供应",
+    "areas": [
+     "巴西",
+     "美国",
+     "阿根廷"
+    ]
+   },
+   {
+    "stage": "榨油",
+    "areas": [
+     "中国",
+     "美国",
+     "巴西"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 豆油合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487207/487211/1472342/index.html"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "P",
+  "name": "棕榈油",
+  "group": "油脂油料",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "油棕鲜果串 → 毛棕榈油 → 精炼分提"
+  ],
+  "downstream": [
+   "食用油与食品加工",
+   "生物柴油",
+   "油脂化工"
+  ],
+  "chains": [
+   [
+    "油棕鲜果串",
+    "毛棕榈油",
+    "精炼分提",
+    "棕榈油"
+   ],
+   [
+    "棕榈油",
+    "食用油与食品加工"
+   ],
+   [
+    "棕榈油",
+    "生物柴油"
+   ],
+   [
+    "棕榈油",
+    "油脂化工"
+   ]
+  ],
+  "drivers": [
+   "产地降雨、鲜果单产和出口政策如何改变供给？",
+   "生柴掺混是否挤压可出口数量？"
+  ],
+  "regions": [
+   {
+    "stage": "油棕种植与压榨",
+    "areas": [
+     "印度尼西亚",
+     "马来西亚"
+    ]
+   },
+   {
+    "stage": "进口精炼消费",
+    "areas": [
+     "中国",
+     "印度"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 棕榈油合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487234/487238/1495874/index.html"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "C",
+  "name": "玉米",
+  "group": "谷物",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "种子与化肥 → 玉米播种收获 → 烘干"
+  ],
+  "downstream": [
+   "饲料 → 养殖",
+   "淀粉 → 深加工",
+   "燃料乙醇"
+  ],
+  "chains": [
+   [
+    "种子与化肥",
+    "玉米播种收获",
+    "烘干",
+    "玉米"
+   ],
+   [
+    "玉米",
+    "饲料",
+    "养殖"
+   ],
+   [
+    "玉米",
+    "淀粉",
+    "深加工"
+   ],
+   [
+    "玉米",
+    "燃料乙醇"
+   ]
+  ],
+  "drivers": [
+   "收割天气和基层售粮是否改变到货？",
+   "饲料替代与深加工收购有无同步变化？"
+  ],
+  "regions": [
+   {
+    "stage": "国内种植",
+    "areas": [
+     "黑龙江",
+     "吉林",
+     "内蒙古"
+    ]
+   },
+   {
+    "stage": "海外种植",
+    "areas": [
+     "美国",
+     "巴西"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 玉米合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/ym/hyygz/486238/index.html"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "CS",
+  "name": "玉米淀粉",
+  "group": "谷物",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "玉米 → 浸泡湿磨及分离"
+  ],
+  "downstream": [
+   "淀粉糖 → 饮料食品",
+   "变性淀粉 → 造纸纺织"
+  ],
+  "chains": [
+   [
+    "玉米",
+    "浸泡湿磨及分离",
+    "玉米淀粉"
+   ],
+   [
+    "玉米淀粉",
+    "淀粉糖",
+    "饮料食品"
+   ],
+   [
+    "玉米淀粉",
+    "变性淀粉",
+    "造纸纺织"
+   ]
+  ],
+  "drivers": [
+   "玉米与副产品价格怎样改变湿磨利润？",
+   "淀粉厂库存及糖浆订单是否变化？"
+  ],
+  "regions": [
+   {
+    "stage": "玉米供应",
+    "areas": [
+     "中国东北",
+     "华北"
+    ]
+   },
+   {
+    "stage": "湿磨加工",
+    "areas": [
+     "山东",
+     "吉林",
+     "河北"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 玉米淀粉合约及上市资料",
+    "url": "https://www.dce.com.cn/dce/channel/list/119.html"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "RR",
+  "name": "粳米",
+  "group": "谷物",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "粳稻谷 → 脱壳碾米"
+  ],
+  "downstream": [
+   "居民口粮",
+   "餐饮与米制食品"
+  ],
+  "chains": [
+   [
+    "粳稻谷",
+    "脱壳碾米",
+    "粳米"
+   ],
+   [
+    "粳米",
+    "居民口粮"
+   ],
+   [
+    "粳米",
+    "餐饮与米制食品"
+   ]
+  ],
+  "drivers": [
+   "粳稻收购价、出米率和米糠副产收入如何？",
+   "成品米渠道是否集中补库？"
+  ],
+  "regions": [
+   {
+    "stage": "粳稻种植",
+    "areas": [
+     "黑龙江",
+     "吉林",
+     "江苏"
+    ]
+   },
+   {
+    "stage": "碾米加工",
+    "areas": [
+     "中国东北",
+     "长三角"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 粳米合约及上市资料",
+    "url": "https://www.dce.com.cn/dce/content/2023/ywlcyzl0/8588664.html"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "JD",
+  "name": "鸡蛋",
+  "group": "饲料养殖",
+  "unit": "元/500千克",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "玉米与豆粕 → 蛋鸡饲料",
+   "青年鸡 → 在产蛋鸡"
+  ],
+  "downstream": [
+   "鲜蛋零售与餐饮",
+   "蛋液蛋粉 → 烘焙食品"
+  ],
+  "chains": [
+   [
+    "玉米与豆粕",
+    "蛋鸡饲料",
+    "鸡蛋"
+   ],
+   [
+    "青年鸡",
+    "在产蛋鸡",
+    "鸡蛋"
+   ],
+   [
+    "鸡蛋",
+    "鲜蛋零售与餐饮"
+   ],
+   [
+    "鸡蛋",
+    "蛋液蛋粉",
+    "烘焙食品"
+   ]
+  ],
+  "drivers": [
+   "在产存栏和高温产蛋率是否下降？",
+   "蛋龄、节前备货与冷库库存如何？"
+  ],
+  "regions": [
+   {
+    "stage": "蛋鸡养殖",
+    "areas": [
+     "河北",
+     "山东",
+     "河南"
+    ]
+   },
+   {
+    "stage": "销区",
+    "areas": [
+     "长三角",
+     "珠三角"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 鸡蛋合约及上市资料",
+    "url": "https://www.dce.com.cn/dce/channel/list/2263.html"
+   },
+   {
+    "title": "FAOSTAT · 作物和畜产品生产统计",
+    "url": "https://www.fao.org/faostat/en/#data/QCL"
+   },
+   {
+    "title": "FAO · 带壳蛋产量与可供消费量定义",
+    "url": "https://www.fao.org/4/x9892e/X9892e06.htm"
+   }
+  ]
+ },
+ {
+  "code": "LH",
+  "name": "生猪",
+  "group": "饲料养殖",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "能繁母猪 → 仔猪育肥",
+   "玉米豆粕 → 饲料"
+  ],
+  "downstream": [
+   "屠宰 → 白条猪与分割肉",
+   "肉制品"
+  ],
+  "chains": [
+   [
+    "能繁母猪",
+    "仔猪育肥",
+    "生猪"
+   ],
+   [
+    "玉米豆粕",
+    "饲料",
+    "生猪"
+   ],
+   [
+    "生猪",
+    "屠宰",
+    "白条猪与分割肉"
+   ],
+   [
+    "生猪",
+    "肉制品"
+   ]
+  ],
+  "drivers": [
+   "仔猪及母猪数据是否支持后续出栏变化？",
+   "压栏、二次育肥和屠宰量是否错位？"
+  ],
+  "regions": [
+   {
+    "stage": "养殖",
+    "areas": [
+     "四川",
+     "河南",
+     "湖南"
+    ]
+   },
+   {
+    "stage": "屠宰消费",
+    "areas": [
+     "中国主要城镇市场"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 生猪合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/sz/hyygz30/6264142/index.html"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "I",
+  "name": "铁矿石",
+  "group": "黑色金属",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "铁矿开采 → 选矿粉块",
+   "海运到港"
+  ],
+  "downstream": [
+   "烧结矿与球团 → 高炉铁水 → 钢坯板材"
+  ],
+  "chains": [
+   [
+    "铁矿开采",
+    "选矿粉块",
+    "铁矿石"
+   ],
+   [
+    "海运到港",
+    "铁矿石"
+   ],
+   [
+    "铁矿石",
+    "烧结矿与球团",
+    "高炉铁水",
+    "钢坯板材"
+   ]
+  ],
+  "drivers": [
+   "澳巴发运、到港与疏港量是否指向供给冲击？",
+   "港口去库同时铁水产量是在增还是减？"
+  ],
+  "regions": [
+   {
+    "stage": "矿山与出口",
+    "areas": [
+     "澳大利亚",
+     "巴西"
+    ]
+   },
+   {
+    "stage": "进口与高炉炼铁",
+    "areas": [
+     "中国沿海港口",
+     "河北"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 铁矿石合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487477/487481/1500303/index.html"
+   },
+   {
+    "title": "世界钢铁协会 2026 年钢铁统计",
+    "url": "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   },
+   {
+    "title": "中国期货业协会 · 铁矿石产业与合约",
+    "url": "https://www.cfachina.org/inv/zsyd/tjsj/qhpzcsxlcs/201510/P020211108527277523944.pdf"
+   }
+  ]
+ },
+ {
+  "code": "JM",
+  "name": "焦煤",
+  "group": "黑色金属",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "原煤开采 → 洗选",
+   "进口炼焦煤运输"
+  ],
+  "downstream": [
+   "配煤炼焦 → 焦炭 → 高炉炼铁"
+  ],
+  "chains": [
+   [
+    "原煤开采",
+    "洗选",
+    "焦煤"
+   ],
+   [
+    "进口炼焦煤运输",
+    "焦煤"
+   ],
+   [
+    "焦煤",
+    "配煤炼焦",
+    "焦炭",
+    "高炉炼铁"
+   ]
+  ],
+  "drivers": [
+   "口岸通关或矿山安检是否收紧可用主焦煤？",
+   "焦企利润和采购库存是否跟随？"
+  ],
+  "regions": [
+   {
+    "stage": "焦煤开采",
+    "areas": [
+     "中国山西",
+     "蒙古国",
+     "澳大利亚"
+    ]
+   },
+   {
+    "stage": "洗选配煤",
+    "areas": [
+     "中国华北"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 焦煤合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487450/487454/1500228/index.html"
+   },
+   {
+    "title": "世界钢铁协会 2026 年钢铁统计",
+    "url": "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/"
+   },
+   {
+    "title": "World Mining Data 2026 · 炼焦煤分国产量",
+    "url": "https://www.world-mining-data.info/wmd/downloads/PDF/WMD%202026.pdf#page=192"
+   }
+  ]
+ },
+ {
+  "code": "J",
+  "name": "焦炭",
+  "group": "黑色金属",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "炼焦煤 → 配煤 → 焦炉干馏"
+  ],
+  "downstream": [
+   "高炉铁水 → 钢坯",
+   "铸造用焦"
+  ],
+  "chains": [
+   [
+    "炼焦煤",
+    "配煤",
+    "焦炉干馏",
+    "焦炭"
+   ],
+   [
+    "焦炭",
+    "高炉铁水",
+    "钢坯"
+   ],
+   [
+    "焦炭",
+    "铸造用焦"
+   ]
+  ],
+  "drivers": [
+   "焦煤成本与钢厂提降价谁在主导？",
+   "高炉开工和焦企库存是否相互印证？"
+  ],
+  "regions": [
+   {
+    "stage": "炼焦",
+    "areas": [
+     "中国山西",
+     "内蒙古",
+     "河北"
+    ]
+   },
+   {
+    "stage": "高炉炼铁",
+    "areas": [
+     "中国河北",
+     "江苏"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 焦炭合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487423/487427/1499525/index.html"
+   },
+   {
+    "title": "世界钢铁协会 2026 年钢铁统计",
+    "url": "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/"
+   },
+   {
+    "title": "国家统计局 · 2025年规模以上工业主要产品产量",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+   },
+   {
+    "title": "印度煤炭部行业统计表11.5 · 焦炉焦分国产量",
+    "url": "https://coal.gov.in/sites/default/files/2024-03/chapter9180326.pdf#page=14"
+   }
+  ]
+ },
+ {
+  "code": "L",
+  "name": "线型低密度聚乙烯",
+  "group": "聚烯烃",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "石脑油或乙烷 → 乙烯",
+   "煤或甲醇 → 烯烃"
+  ],
+  "downstream": [
+   "农用棚膜",
+   "包装膜 → 日用品与工业包装"
+  ],
+  "chains": [
+   [
+    "石脑油或乙烷",
+    "乙烯",
+    "线型低密度聚乙烯"
+   ],
+   [
+    "煤或甲醇",
+    "烯烃",
+    "线型低密度聚乙烯"
+   ],
+   [
+    "线型低密度聚乙烯",
+    "农用棚膜"
+   ],
+   [
+    "线型低密度聚乙烯",
+    "包装膜",
+    "日用品与工业包装"
+   ]
+  ],
+  "drivers": [
+   "装置检修与进口船货能否改变线性料供应？",
+   "棚膜订单及库存是否反映季节需求？"
+  ],
+  "regions": [
+   {
+    "stage": "乙烯聚合",
+    "areas": [
+     "中国沿海",
+     "中东"
+    ]
+   },
+   {
+    "stage": "薄膜加工",
+    "areas": [
+     "中国华东",
+     "华南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 线型低密度聚乙烯合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487342/487346/1498988/index.html"
+   },
+   {
+    "title": "欧盟联合研究中心 · 大宗有机化工原料及工艺",
+    "url": "https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/JRC109279_LVOC_Bref.pdf"
+   }
+  ]
+ },
+ {
+  "code": "V",
+  "name": "聚氯乙烯",
+  "group": "聚烯烃",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "电石或乙烯 → 氯乙烯",
+   "氯碱联产"
+  ],
+  "downstream": [
+   "管材管件 → 建筑市政",
+   "型材 → 门窗"
+  ],
+  "chains": [
+   [
+    "电石或乙烯",
+    "氯乙烯",
+    "聚氯乙烯"
+   ],
+   [
+    "氯碱联产",
+    "聚氯乙烯"
+   ],
+   [
+    "聚氯乙烯",
+    "管材管件",
+    "建筑市政"
+   ],
+   [
+    "聚氯乙烯",
+    "型材",
+    "门窗"
+   ]
+  ],
+  "drivers": [
+   "电石成本与氯碱综合利润是否改变开工？",
+   "管材订单和厂库能否确认需求？"
+  ],
+  "regions": [
+   {
+    "stage": "电石法生产",
+    "areas": [
+     "内蒙古",
+     "新疆"
+    ]
+   },
+   {
+    "stage": "乙烯法生产",
+    "areas": [
+     "中国沿海"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 聚氯乙烯合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487369/487373/1499103/index.html"
+   },
+   {
+    "title": "欧盟联合研究中心 · 大宗有机化工原料及工艺",
+    "url": "https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/JRC109279_LVOC_Bref.pdf"
+   }
+  ]
+ },
+ {
+  "code": "PP",
+  "name": "聚丙烯",
+  "group": "聚烯烃",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "丙烷脱氢或石脑油裂解 → 丙烯",
+   "煤或甲醇 → 烯烃"
+  ],
+  "downstream": [
+   "拉丝料 → 塑编袋",
+   "注塑料 → 家电与汽车部件",
+   "熔喷无纺布"
+  ],
+  "chains": [
+   [
+    "丙烷脱氢或石脑油裂解",
+    "丙烯",
+    "聚丙烯"
+   ],
+   [
+    "煤或甲醇",
+    "烯烃",
+    "聚丙烯"
+   ],
+   [
+    "聚丙烯",
+    "拉丝料",
+    "塑编袋"
+   ],
+   [
+    "聚丙烯",
+    "注塑料",
+    "家电与汽车部件"
+   ],
+   [
+    "聚丙烯",
+    "熔喷无纺布"
+   ]
+  ],
+  "drivers": [
+   "丙烷、甲醇等不同工艺利润是否改变排产？",
+   "拉丝料与共聚料需求是否分化？"
+  ],
+  "regions": [
+   {
+    "stage": "丙烯聚合",
+    "areas": [
+     "中国东部沿海",
+     "中东"
+    ]
+   },
+   {
+    "stage": "塑编注塑加工",
+    "areas": [
+     "中国华东",
+     "华南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 聚丙烯合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487396/487400/1499431/index.html"
+   },
+   {
+    "title": "欧盟联合研究中心 · 大宗有机化工原料及工艺",
+    "url": "https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/JRC109279_LVOC_Bref.pdf"
+   },
+   {
+    "title": "授权日行情字段",
+    "url": "https://tushare.pro/document/2?doc_id=138"
+   },
+   {
+    "title": "证监会月均价期货注册公告",
+    "url": "https://www.csrc.gov.cn/csrc/c100028/c7573295/content.shtml"
+   }
+  ]
+ },
+ {
+  "code": "EG",
+  "name": "乙二醇",
+  "group": "聚酯",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "乙烯 → 环氧乙烷",
+   "煤制合成气 → 草酸酯"
+  ],
+  "downstream": [
+   "聚酯 → 涤纶长丝与短纤",
+   "聚酯瓶片",
+   "防冻液"
+  ],
+  "chains": [
+   [
+    "乙烯",
+    "环氧乙烷",
+    "乙二醇"
+   ],
+   [
+    "煤制合成气",
+    "草酸酯",
+    "乙二醇"
+   ],
+   [
+    "乙二醇",
+    "聚酯",
+    "涤纶长丝与短纤"
+   ],
+   [
+    "乙二醇",
+    "聚酯瓶片"
+   ],
+   [
+    "乙二醇",
+    "防冻液"
+   ]
+  ],
+  "drivers": [
+   "进口船期与煤制开工是否形成累库？",
+   "聚酯负荷和华东港库是否印证？"
+  ],
+  "regions": [
+   {
+    "stage": "石油路线生产",
+    "areas": [
+     "中国沿海",
+     "中东"
+    ]
+   },
+   {
+    "stage": "煤制生产",
+    "areas": [
+     "中国内蒙古",
+     "陕西"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 乙二醇合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/yec63/6138350/6139005/index.html"
+   },
+   {
+    "title": "郑商所白皮书 · 聚酯及化工品上下游",
+    "url": "https://www.czce.com.cn/cn/content_file/gyjys/qhscyjcs/cgxc/2026/4/077939e9d8fc4ad088cd76a52ed8d3a0.pdf"
+   }
+  ]
+ },
+ {
+  "code": "EB",
+  "name": "苯乙烯",
+  "group": "芳烃",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "纯苯、乙烯 → 乙苯 → 脱氢"
+  ],
+  "downstream": [
+   "聚苯乙烯 → 家电包装",
+   "ABS树脂 → 家电与汽车",
+   "合成橡胶"
+  ],
+  "chains": [
+   [
+    "纯苯、乙烯",
+    "乙苯",
+    "脱氢",
+    "苯乙烯"
+   ],
+   [
+    "苯乙烯",
+    "聚苯乙烯",
+    "家电包装"
+   ],
+   [
+    "苯乙烯",
+    "ABS树脂",
+    "家电与汽车"
+   ],
+   [
+    "苯乙烯",
+    "合成橡胶"
+   ]
+  ],
+  "drivers": [
+   "纯苯成本与苯乙烯加工价差是否分化？",
+   "苯乙烯港口库存及三大树脂开工如何？"
+  ],
+  "regions": [
+   {
+    "stage": "生产与进口集散",
+    "areas": [
+     "中国华东"
+    ]
+   },
+   {
+    "stage": "树脂加工",
+    "areas": [
+     "中国华东",
+     "华南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 苯乙烯合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/byx/hyygz42/6189178/index.html"
+   },
+   {
+    "title": "欧盟联合研究中心 · 大宗有机化工原料及工艺",
+    "url": "https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/JRC109279_LVOC_Bref.pdf"
+   }
+  ]
+ },
+ {
+  "code": "BZ",
+  "name": "纯苯",
+  "group": "芳烃",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "石脑油重整或裂解 → 芳烃抽提",
+   "焦化粗苯 → 加氢"
+  ],
+  "downstream": [
+   "苯乙烯 → 聚苯乙烯",
+   "己内酰胺 → 锦纶",
+   "苯酚 → 树脂"
+  ],
+  "chains": [
+   [
+    "石脑油重整或裂解",
+    "芳烃抽提",
+    "纯苯"
+   ],
+   [
+    "焦化粗苯",
+    "加氢",
+    "纯苯"
+   ],
+   [
+    "纯苯",
+    "苯乙烯",
+    "聚苯乙烯"
+   ],
+   [
+    "纯苯",
+    "己内酰胺",
+    "锦纶"
+   ],
+   [
+    "纯苯",
+    "苯酚",
+    "树脂"
+   ]
+  ],
+  "drivers": [
+   "进口到港与炼化检修是否改变纯苯库存？",
+   "苯乙烯和己内酰胺装置是否同步补料？"
+  ],
+  "regions": [
+   {
+    "stage": "炼化与加氢苯",
+    "areas": [
+     "中国华东",
+     "山东"
+    ]
+   },
+   {
+    "stage": "区域供应",
+    "areas": [
+     "韩国",
+     "日本"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 纯苯合约及上市资料",
+    "url": "https://www.dce.com.cn/dce/channel/list/7000027.html"
+   },
+   {
+    "title": "欧盟联合研究中心 · 大宗有机化工原料及工艺",
+    "url": "https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/JRC109279_LVOC_Bref.pdf"
+   }
+  ]
+ },
+ {
+  "code": "PG",
+  "name": "液化石油气",
+  "group": "能源",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "油气田分离 → 丙丁烷",
+   "炼厂副产液化气"
+  ],
+  "downstream": [
+   "民用燃气",
+   "丙烷脱氢 → 丙烯",
+   "丁烷深加工"
+  ],
+  "chains": [
+   [
+    "油气田分离",
+    "丙丁烷",
+    "液化石油气"
+   ],
+   [
+    "炼厂副产液化气",
+    "液化石油气"
+   ],
+   [
+    "液化石油气",
+    "民用燃气"
+   ],
+   [
+    "液化石油气",
+    "丙烷脱氢",
+    "丙烯"
+   ],
+   [
+    "液化石油气",
+    "丁烷深加工"
+   ]
+  ],
+  "drivers": [
+   "外盘丙烷到岸成本与码头库存如何？",
+   "燃烧旺季与化工需求是否同向？"
+  ],
+  "regions": [
+   {
+    "stage": "油气分离与炼制",
+    "areas": [
+     "美国",
+     "中东",
+     "中国"
+    ]
+   },
+   {
+    "stage": "进口接收与加工",
+    "areas": [
+     "中国华南",
+     "华东"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 液化石油气合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/yhsyq/hyygz7622/6210766/index.html"
+   },
+   {
+    "title": "EIA 国际能源数据 · 能源生产与贸易",
+    "url": "https://www.eia.gov/international/data/"
+   }
+  ]
+ },
+ {
+  "code": "LG",
+  "name": "原木",
+  "group": "林纸与木材",
+  "unit": "元/立方米",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "人工林 → 采伐分等 → 出口装船"
+  ],
+  "downstream": [
+   "锯材 → 建筑方木与包装",
+   "板材加工"
+  ],
+  "chains": [
+   [
+    "人工林",
+    "采伐分等",
+    "出口装船",
+    "原木"
+   ],
+   [
+    "原木",
+    "锯材",
+    "建筑方木与包装"
+   ],
+   [
+    "原木",
+    "板材加工"
+   ]
+  ],
+  "drivers": [
+   "新西兰出口报价和海运是否改变到岸成本？",
+   "港口原木辐射松库存与出货如何？"
+  ],
+  "regions": [
+   {
+    "stage": "辐射松供应",
+    "areas": [
+     "新西兰"
+    ]
+   },
+   {
+    "stage": "进口集散与锯材加工",
+    "areas": [
+     "中国山东",
+     "江苏"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 原木合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/8621114/8621115/8622329/index.html"
+   },
+   {
+    "title": "FAO 林产品生产与贸易统计",
+    "url": "https://www.fao.org/forestry/statistics/en/"
+   },
+   {
+    "title": "FAOSTAT · 分国林产品产量",
+    "url": "https://www.fao.org/faostat/en/#data/FO"
+   }
+  ]
+ },
+ {
+  "code": "FB",
+  "name": "纤维板",
+  "group": "林纸与木材",
+  "unit": "元/立方米",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "木材边角料 → 纤维分离",
+   "胶黏剂 → 铺装热压"
+  ],
+  "downstream": [
+   "家具基材",
+   "木地板基材",
+   "室内装修板"
+  ],
+  "chains": [
+   [
+    "木材边角料",
+    "纤维分离",
+    "纤维板"
+   ],
+   [
+    "胶黏剂",
+    "铺装热压",
+    "纤维板"
+   ],
+   [
+    "纤维板",
+    "家具基材"
+   ],
+   [
+    "纤维板",
+    "木地板基材"
+   ],
+   [
+    "纤维板",
+    "室内装修板"
+   ]
+  ],
+  "drivers": [
+   "木纤维和胶黏剂成本是否上升？",
+   "家具订单与板厂开工是否一致？"
+  ],
+  "regions": [
+   {
+    "stage": "木质纤维料与板厂",
+    "areas": [
+     "中国山东",
+     "广西",
+     "江苏"
+    ]
+   },
+   {
+    "stage": "家具加工",
+    "areas": [
+     "中国华东",
+     "华南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 纤维板合约及上市资料",
+    "url": "https://www.dce.com.cn/dce/content/2023/ywlcyzl0/8588664.html"
+   },
+   {
+    "title": "FAO 林产品生产与贸易统计",
+    "url": "https://www.fao.org/forestry/statistics/en/"
+   },
+   {
+    "title": "FAOSTAT · 分国林产品产量",
+    "url": "https://www.fao.org/faostat/en/#data/FO"
+   }
+  ]
+ },
+ {
+  "code": "BB",
+  "name": "胶合板",
+  "group": "林纸与木材",
+  "unit": "元/张",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "原木 → 旋切单板",
+   "胶黏剂 → 组坯热压"
+  ],
+  "downstream": [
+   "家具板",
+   "室内装修",
+   "包装用板"
+  ],
+  "chains": [
+   [
+    "原木",
+    "旋切单板",
+    "胶合板"
+   ],
+   [
+    "胶黏剂",
+    "组坯热压",
+    "胶合板"
+   ],
+   [
+    "胶合板",
+    "家具板"
+   ],
+   [
+    "胶合板",
+    "室内装修"
+   ],
+   [
+    "胶合板",
+    "包装用板"
+   ]
+  ],
+  "drivers": [
+   "单板和胶价如何改变板厂成本？",
+   "合约可交割规格与现货报价是否一致？"
+  ],
+  "regions": [
+   {
+    "stage": "单板及板材加工",
+    "areas": [
+     "中国山东",
+     "广西",
+     "江苏"
+    ]
+   },
+   {
+    "stage": "消费",
+    "areas": [
+     "中国家具及装修产业带"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大连商品交易所 · 胶合板合约及上市资料",
+    "url": "https://www.dce.com.cn/dce/content/2023/ywlcyzl0/8588664.html"
+   },
+   {
+    "title": "FAO 林产品生产与贸易统计",
+    "url": "https://www.fao.org/forestry/statistics/en/"
+   },
+   {
+    "title": "中国期货业协会 · 胶合板和纤维板",
+    "url": "https://edu.cfachina.org/zsyd/tjsj/qhpzcsxlcs/201510/P020210511378768953749.pdf"
+   },
+   {
+    "title": "FAOSTAT · 分国林产品产量",
+    "url": "https://www.fao.org/faostat/en/#data/FO"
+   }
+  ]
+ },
+ {
+  "code": "PM",
+  "name": "普通小麦",
+  "group": "谷物",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "小麦种子与农资 → 播种收获 → 清理入库"
+  ],
+  "downstream": [
+   "面粉 → 主食加工",
+   "饲料替代"
+  ],
+  "chains": [
+   [
+    "小麦种子与农资",
+    "播种收获",
+    "清理入库",
+    "普通小麦"
+   ],
+   [
+    "普通小麦",
+    "面粉",
+    "主食加工"
+   ],
+   [
+    "普通小麦",
+    "饲料替代"
+   ]
+  ],
+  "drivers": [
+   "雨损、芽麦和政策收储是否改变制粉粮供应？",
+   "玉米与小麦饲用价差是否改变需求？"
+  ],
+  "regions": [
+   {
+    "stage": "冬麦种植",
+    "areas": [
+     "河南",
+     "山东",
+     "河北"
+    ]
+   },
+   {
+    "stage": "制粉",
+    "areas": [
+     "中国黄淮与华北"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 普通小麦合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/content_file/flfg/zcjywgz/pzxz/2026/11/9aafa795711d4d74a50cb91e1fa43300.pdf"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "WH",
+  "name": "强筋小麦",
+  "group": "谷物",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "优质麦种 → 蛋白与面筋品质形成 → 分级"
+  ],
+  "downstream": [
+   "强筋粉 → 面包与烘焙",
+   "配粉"
+  ],
+  "chains": [
+   [
+    "优质麦种",
+    "蛋白与面筋品质形成",
+    "分级",
+    "强筋小麦"
+   ],
+   [
+    "强筋小麦",
+    "强筋粉",
+    "面包与烘焙"
+   ],
+   [
+    "强筋小麦",
+    "配粉"
+   ]
+  ],
+  "drivers": [
+   "降雨是否降低可交割筋力合格率？",
+   "强普麦价差和面粉厂配麦采购是否支持？"
+  ],
+  "regions": [
+   {
+    "stage": "优质强筋麦种植",
+    "areas": [
+     "河南",
+     "河北",
+     "山东"
+    ]
+   },
+   {
+    "stage": "专用粉加工",
+    "areas": [
+     "中国华北",
+     "黄淮"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 强筋小麦合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/content_file/flfg/zcjywgz/pzxz/2026/11/5e74234706674d52a0554fa0fde6d089.pdf"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "RI",
+  "name": "早籼稻",
+  "group": "谷物",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "早稻播种 → 收割烘干"
+  ],
+  "downstream": [
+   "早籼米 → 口粮与米粉加工",
+   "储备轮换"
+  ],
+  "chains": [
+   [
+    "早稻播种",
+    "收割烘干",
+    "早籼稻"
+   ],
+   [
+    "早籼稻",
+    "早籼米",
+    "口粮与米粉加工"
+   ],
+   [
+    "早籼稻",
+    "储备轮换"
+   ]
+  ],
+  "drivers": [
+   "早稻收割降雨和上市量是否影响供给？",
+   "轮入收购是否挤压商业流通粮？"
+  ],
+  "regions": [
+   {
+    "stage": "早稻种植",
+    "areas": [
+     "湖南",
+     "江西",
+     "广西"
+    ]
+   },
+   {
+    "stage": "碾米与收储",
+    "areas": [
+     "长江中下游",
+     "华南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 早籼稻合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/uploadfile/2024/02/07/20240207150331453.pdf"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   }
+  ]
+ },
+ {
+  "code": "LR",
+  "name": "晚籼稻",
+  "group": "谷物",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "晚季籼稻育秧 → 灌浆 → 收割烘干"
+  ],
+  "downstream": [
+   "晚籼米 → 口粮",
+   "精米加工"
+  ],
+  "chains": [
+   [
+    "晚季籼稻育秧",
+    "灌浆",
+    "收割烘干",
+    "晚籼稻"
+   ],
+   [
+    "晚籼稻",
+    "晚籼米",
+    "口粮"
+   ],
+   [
+    "晚籼稻",
+    "精米加工"
+   ]
+  ],
+  "drivers": [
+   "灌浆期高温与秋收降雨是否损害品质？",
+   "优质晚稻收购与储备轮换如何？"
+  ],
+  "regions": [
+   {
+    "stage": "籼稻种植",
+    "areas": [
+     "江西",
+     "湖南",
+     "湖北"
+    ]
+   },
+   {
+    "stage": "碾米消费",
+    "areas": [
+     "长江中下游"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 晚籼稻合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/content_file/gyjys/qhscyjcs/cgxc/2026/4/077939e9d8fc4ad088cd76a52ed8d3a0.pdf"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "郑商所日报",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261127/FutureDataDaily.txt"
+   },
+   {
+    "title": "暂停挂牌通知（交易所会员转载）",
+    "url": "https://www.bocifco.com/newsinfo.aspx?cid=3&id=49585"
+   }
+  ]
+ },
+ {
+  "code": "JR",
+  "name": "粳稻",
+  "group": "谷物",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "粳稻播栽 → 灌浆收割"
+  ],
+  "downstream": [
+   "粳米 → 居民主食",
+   "米糠 → 米糠油"
+  ],
+  "chains": [
+   [
+    "粳稻播栽",
+    "灌浆收割",
+    "粳稻"
+   ],
+   [
+    "粳稻",
+    "粳米",
+    "居民主食"
+   ],
+   [
+    "粳稻",
+    "米糠",
+    "米糠油"
+   ]
+  ],
+  "drivers": [
+   "低温早霜是否影响灌浆和整精米率？",
+   "原粮与成品粳米价差是否支持加工？"
+  ],
+  "regions": [
+   {
+    "stage": "粳稻种植",
+    "areas": [
+     "黑龙江",
+     "吉林",
+     "江苏"
+    ]
+   },
+   {
+    "stage": "碾米",
+    "areas": [
+     "中国东北",
+     "江苏"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 粳稻合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/uploadfile/2024/02/07/20240207154502478.pdf"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   }
+  ]
+ },
+ {
+  "code": "RS",
+  "name": "油菜籽",
+  "group": "油脂油料",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "油菜播种 → 开花结荚 → 收割"
+  ],
+  "downstream": [
+   "压榨 → 菜籽油",
+   "压榨 → 菜籽粕"
+  ],
+  "chains": [
+   [
+    "油菜播种",
+    "开花结荚",
+    "收割",
+    "油菜籽"
+   ],
+   [
+    "油菜籽",
+    "压榨",
+    "菜籽油"
+   ],
+   [
+    "油菜籽",
+    "压榨",
+    "菜籽粕"
+   ]
+  ],
+  "drivers": [
+   "国产新季单产与含油率如何？",
+   "进口菜籽到岸成本对国产菜籽形成多大替代？"
+  ],
+  "regions": [
+   {
+    "stage": "国产冬油菜",
+    "areas": [
+     "长江流域"
+    ]
+   },
+   {
+    "stage": "海外油菜籽供应",
+    "areas": [
+     "加拿大",
+     "澳大利亚"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 油菜籽合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/content_file/gyjys/qhscyjcs/cgxc/2026/4/077939e9d8fc4ad088cd76a52ed8d3a0.pdf"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "RM",
+  "name": "菜籽粕",
+  "group": "饲料养殖",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "菜籽 → 压榨脱油"
+  ],
+  "downstream": [
+   "水产饲料 → 鱼虾养殖",
+   "禽畜配合饲料"
+  ],
+  "chains": [
+   [
+    "菜籽",
+    "压榨脱油",
+    "菜籽粕"
+   ],
+   [
+    "菜籽粕",
+    "水产饲料",
+    "鱼虾养殖"
+   ],
+   [
+    "菜籽粕",
+    "禽畜配合饲料"
+   ]
+  ],
+  "drivers": [
+   "菜籽进口和油厂开机是否减少供货？",
+   "水产旺季与豆菜粕价差是否拉动添加量？"
+  ],
+  "regions": [
+   {
+    "stage": "菜籽供应",
+    "areas": [
+     "加拿大",
+     "长江流域"
+    ]
+   },
+   {
+    "stage": "压榨与饲用",
+    "areas": [
+     "中国沿海",
+     "长江流域"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 菜籽粕合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/flfg/zcjywgz/pzxz/webinfo/2026/5/0a9accc72e0a4b64b8fc1d52153e6d0b.htm"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "OI",
+  "name": "菜籽油",
+  "group": "油脂油料",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "菜籽 → 压榨或浸出 → 菜油精炼"
+  ],
+  "downstream": [
+   "烹饪油",
+   "餐饮和食品工业"
+  ],
+  "chains": [
+   [
+    "菜籽",
+    "压榨或浸出",
+    "菜油精炼",
+    "菜籽油"
+   ],
+   [
+    "菜籽油",
+    "烹饪油"
+   ],
+   [
+    "菜籽油",
+    "餐饮和食品工业"
+   ]
+  ],
+  "drivers": [
+   "进口菜籽及菜油船期是否紧张？",
+   "与豆油、葵油的价差是否导致配方替换？"
+  ],
+  "regions": [
+   {
+    "stage": "进口菜籽供应",
+    "areas": [
+     "加拿大",
+     "澳大利亚"
+    ]
+   },
+   {
+    "stage": "国产压榨",
+    "areas": [
+     "四川",
+     "湖北",
+     "湖南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 菜籽油合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/flfg/zcjywgz/pzxz/webinfo/2026/5/cb46f7dc46904b92a70b618c24febab7.htm"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "SO",
+  "name": "葵花籽油",
+  "group": "油脂油料",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "油用向日葵 → 葵籽压榨或浸出 → 毛葵油"
+  ],
+  "downstream": [
+   "精炼与分装 → 家庭食用油",
+   "调和油与食品加工"
+  ],
+  "chains": [
+   [
+    "油用向日葵",
+    "葵籽压榨或浸出",
+    "毛葵油",
+    "葵花籽油"
+   ],
+   [
+    "葵花籽油",
+    "精炼与分装",
+    "家庭食用油"
+   ],
+   [
+    "葵花籽油",
+    "调和油与食品加工"
+   ]
+  ],
+  "drivers": [
+   "黑海压榨及港口装运是否受扰？",
+   "进口成本与豆油、菜油价差如何改变替代需求？"
+  ],
+  "regions": [
+   {
+    "stage": "葵籽与葵油供应",
+    "areas": [
+     "俄罗斯",
+     "乌克兰",
+     "阿根廷"
+    ]
+   },
+   {
+    "stage": "国内葵籽",
+    "areas": [
+     "内蒙古",
+     "新疆"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 葵花籽油合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/sspz/khzyqgqq/bzhykhzy/qhhykhzy/H077002031002001index_1.htm"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "郑商所 · 葵花籽油产销、贸易和合约手册",
+    "url": "https://www.czce.com.cn/cn/content_file/ztlm/khzyqhjqqsszt/tjclkhzy/2026/11/06c6cb6cba6946d28fa7424f2fe0dbde.pdf"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "PK",
+  "name": "花生",
+  "group": "油脂油料",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "花生种植 → 收获晾晒 → 脱壳筛选"
+  ],
+  "downstream": [
+   "压榨 → 花生油与花生粕",
+   "食用花生仁 → 食品"
+  ],
+  "chains": [
+   [
+    "花生种植",
+    "收获晾晒",
+    "脱壳筛选",
+    "花生"
+   ],
+   [
+    "花生",
+    "压榨",
+    "花生油与花生粕"
+   ],
+   [
+    "花生",
+    "食用花生仁",
+    "食品"
+   ]
+  ],
+  "drivers": [
+   "产区降雨、含油率和霉变比例如何？",
+   "油厂收购与食用大粒仁需求是否分化？"
+  ],
+  "regions": [
+   {
+    "stage": "国内种植",
+    "areas": [
+     "河南",
+     "山东",
+     "辽宁"
+    ]
+   },
+   {
+    "stage": "压榨与食品加工",
+    "areas": [
+     "山东",
+     "河南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 花生合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/sspz/hsqh/bzhy/qhhy/H077002026002001index_1.htm"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "CF",
+  "name": "棉花",
+  "group": "棉纺",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "棉田 → 籽棉采收 → 轧花皮棉"
+  ],
+  "downstream": [
+   "棉纱 → 棉布与服装",
+   "工业用棉织品"
+  ],
+  "chains": [
+   [
+    "棉田",
+    "籽棉采收",
+    "轧花皮棉",
+    "棉花"
+   ],
+   [
+    "棉花",
+    "棉纱",
+    "棉布与服装"
+   ],
+   [
+    "棉花",
+    "工业用棉织品"
+   ]
+  ],
+  "drivers": [
+   "霜期与采摘进度是否影响新棉品级？",
+   "纺厂用棉、进口棉价差和库存是否确认？"
+  ],
+  "regions": [
+   {
+    "stage": "棉花种植与轧花",
+    "areas": [
+     "中国新疆"
+    ]
+   },
+   {
+    "stage": "纺织",
+    "areas": [
+     "中国新疆",
+     "山东及长三角"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 棉花合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/flfg/zcjywgz/pzxz/webinfo/2026/1/8506710bd6b24d2d83f56f22f5b22830.htm"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "CY",
+  "name": "棉纱",
+  "group": "棉纺",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "皮棉 → 清梳并条纺纱"
+  ],
+  "downstream": [
+   "棉布 → 印染面料 → 服装与家纺"
+  ],
+  "chains": [
+   [
+    "皮棉",
+    "清梳并条纺纱",
+    "棉纱"
+   ],
+   [
+    "棉纱",
+    "棉布",
+    "印染面料",
+    "服装与家纺"
+   ]
+  ],
+  "drivers": [
+   "棉纱与皮棉加工价差是否改善？",
+   "织厂接单与进口纱到货是否同步？"
+  ],
+  "regions": [
+   {
+    "stage": "皮棉供应",
+    "areas": [
+     "中国新疆",
+     "美国",
+     "巴西"
+    ]
+   },
+   {
+    "stage": "纺纱",
+    "areas": [
+     "中国新疆",
+     "中国山东",
+     "印度"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 棉纱合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/sspz/miansha/bzhy/qhhy/H077002019001001index_1.htm"
+   },
+   {
+    "title": "USDA 农产品供需数据库 · 分作物、国家和市场年度",
+    "url": "https://fas.usda.gov/psdonline"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "SR",
+  "name": "白糖",
+  "group": "糖与果品",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "甘蔗或甜菜 → 榨糖结晶",
+   "进口原糖 → 精炼"
+  ],
+  "downstream": [
+   "食糖分装",
+   "饮料、烘焙与糖果生产"
+  ],
+  "chains": [
+   [
+    "甘蔗或甜菜",
+    "榨糖结晶",
+    "白糖"
+   ],
+   [
+    "进口原糖",
+    "精炼",
+    "白糖"
+   ],
+   [
+    "白糖",
+    "食糖分装"
+   ],
+   [
+    "白糖",
+    "饮料、烘焙与糖果生产"
+   ]
+  ],
+  "drivers": [
+   "巴西制糖比及广西开榨进度如何？",
+   "进口利润与销糖库存能否解释价差？"
+  ],
+  "regions": [
+   {
+    "stage": "甘蔗糖",
+    "areas": [
+     "巴西",
+     "中国广西与云南"
+    ]
+   },
+   {
+    "stage": "甜菜糖",
+    "areas": [
+     "中国内蒙古",
+     "新疆"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 白糖合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/flfg/zcjywgz/pzxz/webinfo/2024/06/1715235251656036.htm"
+   },
+   {
+    "title": "FAOSTAT · 作物和畜产品生产统计",
+    "url": "https://www.fao.org/faostat/en/#data/QCL"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "AP",
+  "name": "苹果",
+  "group": "糖与果品",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "苹果园 → 花期授粉 → 套袋采收分级"
+  ],
+  "downstream": [
+   "冷库鲜销 → 水果批零",
+   "次果 → 果汁加工"
+  ],
+  "chains": [
+   [
+    "苹果园",
+    "花期授粉",
+    "套袋采收分级",
+    "苹果"
+   ],
+   [
+    "苹果",
+    "冷库鲜销",
+    "水果批零"
+   ],
+   [
+    "苹果",
+    "次果",
+    "果汁加工"
+   ]
+  ],
+  "drivers": [
+   "霜冻和冰雹是否影响优果率？",
+   "冷库剩余货量和走货速度是否支持报价？"
+  ],
+  "regions": [
+   {
+    "stage": "鲜果种植",
+    "areas": [
+     "陕西",
+     "山东",
+     "甘肃"
+    ]
+   },
+   {
+    "stage": "库藏与分级",
+    "areas": [
+     "中国西北与胶东产区"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 苹果合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/sspz/pg/bzhy/qhhy/H077002021001001index_1.htm"
+   },
+   {
+    "title": "FAOSTAT · 作物和畜产品生产统计",
+    "url": "https://www.fao.org/faostat/en/#data/QCL"
+   },
+   {
+    "title": "USDA PSD · 全球产量原始数据",
+    "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip"
+   }
+  ]
+ },
+ {
+  "code": "CJ",
+  "name": "红枣",
+  "group": "糖与果品",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "枣园 → 采收晾干 → 筛分分级"
+  ],
+  "downstream": [
+   "干枣零售",
+   "休闲食品与糕点"
+  ],
+  "chains": [
+   [
+    "枣园",
+    "采收晾干",
+    "筛分分级",
+    "红枣"
+   ],
+   [
+    "红枣",
+    "干枣零售"
+   ],
+   [
+    "红枣",
+    "休闲食品与糕点"
+   ]
+  ],
+  "drivers": [
+   "高温、落果和单粒重量是否影响合格率？",
+   "新季干枣与旧季库存是否同时增加？"
+  ],
+  "regions": [
+   {
+    "stage": "灰枣生产",
+    "areas": [
+     "新疆阿克苏",
+     "喀什",
+     "巴州"
+    ]
+   },
+   {
+    "stage": "加工集散",
+    "areas": [
+     "新疆",
+     "河北沧州"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 红枣合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/sspz/hzqh/bzhy/qhhy/H077002022002001index_1.htm"
+   },
+   {
+    "title": "FAOSTAT · 作物和畜产品生产统计",
+    "url": "https://www.fao.org/faostat/en/#data/QCL"
+   }
+  ]
+ },
+ {
+  "code": "TA",
+  "name": "精对苯二甲酸",
+  "group": "聚酯",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "石脑油 → 混合芳烃 → 对二甲苯"
+  ],
+  "downstream": [
+   "涤纶长丝 → 纺织",
+   "涤纶短纤 → 纱线",
+   "聚酯瓶片 → 饮料包装"
+  ],
+  "chains": [
+   [
+    "石脑油",
+    "混合芳烃",
+    "对二甲苯",
+    "精对苯二甲酸"
+   ],
+   [
+    "精对苯二甲酸",
+    "涤纶长丝",
+    "纺织"
+   ],
+   [
+    "精对苯二甲酸",
+    "涤纶短纤",
+    "纱线"
+   ],
+   [
+    "精对苯二甲酸",
+    "聚酯瓶片",
+    "饮料包装"
+   ]
+  ],
+  "drivers": [
+   "PX到货和PTA大装置检修怎样改变加工费？",
+   "聚酯开工与成品库存是否支持补料？"
+  ],
+  "regions": [
+   {
+    "stage": "对二甲苯与PTA生产",
+    "areas": [
+     "中国浙江",
+     "江苏",
+     "辽宁"
+    ]
+   },
+   {
+    "stage": "聚酯加工",
+    "areas": [
+     "长三角"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 精对苯二甲酸合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/flfg/zcjywgz/pzxz/webinfo/2026/5/5f2d6e314f134ab59cadfe997b3e69c8.htm"
+   },
+   {
+    "title": "郑商所白皮书 · 聚酯及化工品上下游",
+    "url": "https://www.czce.com.cn/cn/content_file/gyjys/qhscyjcs/cgxc/2026/4/077939e9d8fc4ad088cd76a52ed8d3a0.pdf"
+   }
+  ]
+ },
+ {
+  "code": "PX",
+  "name": "对二甲苯",
+  "group": "芳烃",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "石脑油重整 → 混合二甲苯 → 分离异构化"
+  ],
+  "downstream": [
+   "精对苯二甲酸 → 聚酯纤维与瓶片"
+  ],
+  "chains": [
+   [
+    "石脑油重整",
+    "混合二甲苯",
+    "分离异构化",
+    "对二甲苯"
+   ],
+   [
+    "对二甲苯",
+    "精对苯二甲酸",
+    "聚酯纤维与瓶片"
+   ]
+  ],
+  "drivers": [
+   "芳烃调油需求与PX装置检修是否挤压货源？",
+   "PTA装置开工如何变化？"
+  ],
+  "regions": [
+   {
+    "stage": "芳烃生产",
+    "areas": [
+     "中国沿海",
+     "韩国",
+     "日本"
+    ]
+   },
+   {
+    "stage": "下游氧化",
+    "areas": [
+     "中国浙江",
+     "江苏"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 对二甲苯合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/sspz/dejbqhqq/bzhy/qhhy/H077002027002001index_1.htm"
+   },
+   {
+    "title": "欧盟联合研究中心 · 大宗有机化工原料及工艺",
+    "url": "https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/JRC109279_LVOC_Bref.pdf"
+   }
+  ]
+ },
+ {
+  "code": "PF",
+  "name": "涤纶短纤",
+  "group": "聚酯",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "精对苯二甲酸、乙二醇 → 聚酯熔体 → 纺丝切断"
+  ],
+  "downstream": [
+   "纯涤纱与混纺纱 → 织物",
+   "无纺布与填充料"
+  ],
+  "chains": [
+   [
+    "精对苯二甲酸、乙二醇",
+    "聚酯熔体",
+    "纺丝切断",
+    "涤纶短纤"
+   ],
+   [
+    "涤纶短纤",
+    "纯涤纱与混纺纱",
+    "织物"
+   ],
+   [
+    "涤纶短纤",
+    "无纺布与填充料"
+   ]
+  ],
+  "drivers": [
+   "原料成本和短纤加工差如何？",
+   "纱厂开机、棉涤价差和短纤库存是否变化？"
+  ],
+  "regions": [
+   {
+    "stage": "聚酯短纤生产",
+    "areas": [
+     "中国江苏",
+     "福建",
+     "浙江"
+    ]
+   },
+   {
+    "stage": "纺纱与无纺加工",
+    "areas": [
+     "中国华东"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 涤纶短纤合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/sspz/dxqh/bzhy/qhhy/H077002025002001index_1.htm"
+   },
+   {
+    "title": "郑商所白皮书 · 聚酯及化工品上下游",
+    "url": "https://www.czce.com.cn/cn/content_file/gyjys/qhscyjcs/cgxc/2026/4/077939e9d8fc4ad088cd76a52ed8d3a0.pdf"
+   }
+  ]
+ },
+ {
+  "code": "PR",
+  "name": "瓶级聚酯切片",
+  "group": "聚酯",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "精对苯二甲酸、乙二醇 → 聚合与增粘"
+  ],
+  "downstream": [
+   "瓶坯 → 饮料瓶与食用油瓶",
+   "聚酯包装片材"
+  ],
+  "chains": [
+   [
+    "精对苯二甲酸、乙二醇",
+    "聚合与增粘",
+    "瓶级聚酯切片"
+   ],
+   [
+    "瓶级聚酯切片",
+    "瓶坯",
+    "饮料瓶与食用油瓶"
+   ],
+   [
+    "瓶级聚酯切片",
+    "聚酯包装片材"
+   ]
+  ],
+  "drivers": [
+   "饮料灌装节奏与海外订单如何？",
+   "大装置检修、产能投放和瓶片加工差是否吻合？"
+  ],
+  "regions": [
+   {
+    "stage": "瓶片生产",
+    "areas": [
+     "中国江苏",
+     "浙江",
+     "海南"
+    ]
+   },
+   {
+    "stage": "瓶坯吹塑",
+    "areas": [
+     "中国饮料制造区"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 瓶级聚酯切片合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/sspz/ppqh/bzhy/qhhy/H077002029002001index_1.htm"
+   },
+   {
+    "title": "郑商所白皮书 · 聚酯及化工品上下游",
+    "url": "https://www.czce.com.cn/cn/content_file/gyjys/qhscyjcs/cgxc/2026/4/077939e9d8fc4ad088cd76a52ed8d3a0.pdf"
+   }
+  ]
+ },
+ {
+  "code": "PL",
+  "name": "丙烯",
+  "group": "聚烯烃",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "丙烷脱氢",
+   "炼化裂解",
+   "煤或甲醇制烯烃"
+  ],
+  "downstream": [
+   "聚丙烯 → 塑料制品",
+   "环氧丙烷 → 聚氨酯",
+   "丙烯腈 → 化纤"
+  ],
+  "chains": [
+   [
+    "丙烷脱氢",
+    "丙烯"
+   ],
+   [
+    "炼化裂解",
+    "丙烯"
+   ],
+   [
+    "煤或甲醇制烯烃",
+    "丙烯"
+   ],
+   [
+    "丙烯",
+    "聚丙烯",
+    "塑料制品"
+   ],
+   [
+    "丙烯",
+    "环氧丙烷",
+    "聚氨酯"
+   ],
+   [
+    "丙烯",
+    "丙烯腈",
+    "化纤"
+   ]
+  ],
+  "drivers": [
+   "丙烷成本是否导致脱氢装置降负？",
+   "下游聚丙烯、环氧丙烷采购是否同步？"
+  ],
+  "regions": [
+   {
+    "stage": "丙烯生产",
+    "areas": [
+     "中国山东",
+     "江苏",
+     "浙江"
+    ]
+   },
+   {
+    "stage": "进口原料",
+    "areas": [
+     "美国",
+     "中东"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 丙烯合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/sspz/bxqhqq/bzhy/qhhy/H077002030002001index_1.htm"
+   },
+   {
+    "title": "欧盟联合研究中心 · 大宗有机化工原料及工艺",
+    "url": "https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/JRC109279_LVOC_Bref.pdf"
+   }
+  ]
+ },
+ {
+  "code": "MA",
+  "name": "甲醇",
+  "group": "基础化工",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "煤气化或天然气重整 → 合成气"
+  ],
+  "downstream": [
+   "烯烃 → 聚丙烯",
+   "甲醛 → 板材树脂",
+   "醋酸"
+  ],
+  "chains": [
+   [
+    "煤气化或天然气重整",
+    "合成气",
+    "甲醇"
+   ],
+   [
+    "甲醇",
+    "烯烃",
+    "聚丙烯"
+   ],
+   [
+    "甲醇",
+    "甲醛",
+    "板材树脂"
+   ],
+   [
+    "甲醇",
+    "醋酸"
+   ]
+  ],
+  "drivers": [
+   "内陆煤制成本和沿海进口到货是否背离？",
+   "甲醇制烯烃负荷是否带动港库变化？"
+  ],
+  "regions": [
+   {
+    "stage": "煤制",
+    "areas": [
+     "中国内蒙古",
+     "陕西"
+    ]
+   },
+   {
+    "stage": "天然气制与出口",
+    "areas": [
+     "中东"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 甲醇合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/flfg/zcjywgz/pzxz/webinfo/2024/02/1708568084772420.htm"
+   },
+   {
+    "title": "郑商所白皮书 · 聚酯及化工品上下游",
+    "url": "https://www.czce.com.cn/cn/content_file/gyjys/qhscyjcs/cgxc/2026/4/077939e9d8fc4ad088cd76a52ed8d3a0.pdf"
+   }
+  ]
+ },
+ {
+  "code": "SH",
+  "name": "烧碱",
+  "group": "基础化工",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "原盐 → 盐水电解",
+   "电力 → 氯碱联产"
+  ],
+  "downstream": [
+   "氧化铝 → 电解铝",
+   "造纸制浆",
+   "黏胶纤维"
+  ],
+  "chains": [
+   [
+    "原盐",
+    "盐水电解",
+    "烧碱"
+   ],
+   [
+    "电力",
+    "氯碱联产",
+    "烧碱"
+   ],
+   [
+    "烧碱",
+    "氧化铝",
+    "电解铝"
+   ],
+   [
+    "烧碱",
+    "造纸制浆"
+   ],
+   [
+    "烧碱",
+    "黏胶纤维"
+   ]
+  ],
+  "drivers": [
+   "氧化铝耗碱量是否变化？",
+   "液氯联产收益、电价和检修是否约束烧碱供给？"
+  ],
+  "regions": [
+   {
+    "stage": "电解生产",
+    "areas": [
+     "中国山东",
+     "江苏",
+     "内蒙古"
+    ]
+   },
+   {
+    "stage": "氧化铝用碱",
+    "areas": [
+     "中国山东",
+     "山西",
+     "广西"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 烧碱合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/sspz/sjqhqq/bzhy/qhhy/H077002028002001index_1.htm"
+   },
+   {
+    "title": "郑商所白皮书 · 聚酯及化工品上下游",
+    "url": "https://www.czce.com.cn/cn/content_file/gyjys/qhscyjcs/cgxc/2026/4/077939e9d8fc4ad088cd76a52ed8d3a0.pdf"
+   }
+  ]
+ },
+ {
+  "code": "SA",
+  "name": "纯碱",
+  "group": "基础化工",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "天然碱矿加工",
+   "原盐、石灰石或合成氨 → 合成碱"
+  ],
+  "downstream": [
+   "重碱 → 浮法与光伏玻璃",
+   "轻碱 → 洗涤剂、无机盐"
+  ],
+  "chains": [
+   [
+    "天然碱矿加工",
+    "纯碱"
+   ],
+   [
+    "原盐、石灰石或合成氨",
+    "合成碱",
+    "纯碱"
+   ],
+   [
+    "纯碱",
+    "重碱",
+    "浮法与光伏玻璃"
+   ],
+   [
+    "纯碱",
+    "轻碱",
+    "洗涤剂、无机盐"
+   ]
+  ],
+  "drivers": [
+   "玻璃窑炉冷修与纯碱新产能是否叠加？",
+   "企业库存及重轻碱价差如何？"
+  ],
+  "regions": [
+   {
+    "stage": "天然碱",
+    "areas": [
+     "中国内蒙古",
+     "美国怀俄明"
+    ]
+   },
+   {
+    "stage": "合成碱",
+    "areas": [
+     "中国青海",
+     "河南",
+     "山东"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 纯碱合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/flfg/zcjywgz/pzxz/webinfo/2024/02/1708568068815415.htm"
+   },
+   {
+    "title": "郑商所白皮书 · 聚酯及化工品上下游",
+    "url": "https://www.czce.com.cn/cn/content_file/gyjys/qhscyjcs/cgxc/2026/4/077939e9d8fc4ad088cd76a52ed8d3a0.pdf"
+   },
+   {
+    "title": "USGS《2026矿产摘要》纯碱分册第2页",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-soda-ash.pdf#page=2"
+   }
+  ]
+ },
+ {
+  "code": "FG",
+  "name": "玻璃",
+  "group": "玻璃建材",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "石英砂、纯碱、石灰石 → 浮法窑炉",
+   "燃料"
+  ],
+  "downstream": [
+   "建筑玻璃 → 门窗幕墙",
+   "深加工板玻璃"
+  ],
+  "chains": [
+   [
+    "石英砂、纯碱、石灰石",
+    "浮法窑炉",
+    "玻璃"
+   ],
+   [
+    "燃料",
+    "玻璃"
+   ],
+   [
+    "玻璃",
+    "建筑玻璃",
+    "门窗幕墙"
+   ],
+   [
+    "玻璃",
+    "深加工板玻璃"
+   ]
+  ],
+  "drivers": [
+   "冷修点火和燃料价格如何改变日熔量？",
+   "地产竣工及深加工订单能否消化厂库？"
+  ],
+  "regions": [
+   {
+    "stage": "浮法生产",
+    "areas": [
+     "中国河北沙河",
+     "湖北",
+     "山东"
+    ]
+   },
+   {
+    "stage": "深加工",
+    "areas": [
+     "中国建筑与汽车产业带"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 玻璃合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/flfg/zcjywgz/pzxz/webinfo/2024/02/1708568065905384.htm"
+   },
+   {
+    "title": "郑商所白皮书 · 聚酯及化工品上下游",
+    "url": "https://www.czce.com.cn/cn/content_file/gyjys/qhscyjcs/cgxc/2026/4/077939e9d8fc4ad088cd76a52ed8d3a0.pdf"
+   },
+   {
+    "title": "USGS《2026矿产摘要》纯碱分册第2页",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-soda-ash.pdf#page=2"
+   }
+  ]
+ },
+ {
+  "code": "UR",
+  "name": "尿素",
+  "group": "化肥",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "煤气化或天然气重整 → 合成氨",
+   "二氧化碳"
+  ],
+  "downstream": [
+   "农用氮肥与复合肥",
+   "脲醛树脂 → 人造板",
+   "车用尿素"
+  ],
+  "chains": [
+   [
+    "煤气化或天然气重整",
+    "合成氨",
+    "尿素"
+   ],
+   [
+    "二氧化碳",
+    "尿素"
+   ],
+   [
+    "尿素",
+    "农用氮肥与复合肥"
+   ],
+   [
+    "尿素",
+    "脲醛树脂",
+    "人造板"
+   ],
+   [
+    "尿素",
+    "车用尿素"
+   ]
+  ],
+  "drivers": [
+   "春耕秋肥和出口节奏是否重叠？",
+   "煤气成本、装置检修与企业库存如何？"
+  ],
+  "regions": [
+   {
+    "stage": "煤制尿素",
+    "areas": [
+     "中国山西",
+     "内蒙古",
+     "山东"
+    ]
+   },
+   {
+    "stage": "气制尿素",
+    "areas": [
+     "中国西南",
+     "中东"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 尿素合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/flfg/zcjywgz/pzxz/webinfo/2026/1/da407dff6788407687b034d24eadbe41.htm"
+   },
+   {
+    "title": "郑商所白皮书 · 聚酯及化工品上下游",
+    "url": "https://www.czce.com.cn/cn/content_file/gyjys/qhscyjcs/cgxc/2026/4/077939e9d8fc4ad088cd76a52ed8d3a0.pdf"
+   }
+  ]
+ },
+ {
+  "code": "SF",
+  "name": "硅铁",
+  "group": "铁合金",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "硅石、还原剂、钢屑 → 矿热炉",
+   "电力"
+  ],
+  "downstream": [
+   "炼钢脱氧剂",
+   "金属镁冶炼"
+  ],
+  "chains": [
+   [
+    "硅石、还原剂、钢屑",
+    "矿热炉",
+    "硅铁"
+   ],
+   [
+    "电力",
+    "硅铁"
+   ],
+   [
+    "硅铁",
+    "炼钢脱氧剂"
+   ],
+   [
+    "硅铁",
+    "金属镁冶炼"
+   ]
+  ],
+  "drivers": [
+   "电价与限电是否促使矿热炉停产？",
+   "钢招和镁厂需求是否分别变化？"
+  ],
+  "regions": [
+   {
+    "stage": "冶炼",
+    "areas": [
+     "中国宁夏",
+     "青海",
+     "内蒙古"
+    ]
+   },
+   {
+    "stage": "炼钢与金属镁",
+    "areas": [
+     "中国钢厂",
+     "陕西镁业"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 硅铁合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/sspz/gt/bzhy/qhhy/H077002017001001index_1.htm"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   },
+   {
+    "title": "USGS · 2026 矿产摘要硅分册",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf"
+   }
+  ]
+ },
+ {
+  "code": "SM",
+  "name": "锰硅",
+  "group": "铁合金",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "锰矿、焦炭、硅石 → 矿热炉",
+   "电力"
+  ],
+  "downstream": [
+   "炼钢脱氧合金化 → 螺纹钢及其他钢材"
+  ],
+  "chains": [
+   [
+    "锰矿、焦炭、硅石",
+    "矿热炉",
+    "锰硅"
+   ],
+   [
+    "电力",
+    "锰硅"
+   ],
+   [
+    "锰硅",
+    "炼钢脱氧合金化",
+    "螺纹钢及其他钢材"
+   ]
+  ],
+  "drivers": [
+   "进口锰矿装运、港库及电价如何？",
+   "月度钢招价格和合金厂库存是否支持涨跌？"
+  ],
+  "regions": [
+   {
+    "stage": "锰矿供应",
+    "areas": [
+     "南非",
+     "加蓬",
+     "澳大利亚"
+    ]
+   },
+   {
+    "stage": "合金冶炼",
+    "areas": [
+     "中国内蒙古",
+     "宁夏",
+     "广西"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 锰硅合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/sspz/meng/bzhy/qhhy/H077002020001001index_1.htm"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "ZC",
+  "name": "动力煤",
+  "group": "能源",
+  "unit": "元/吨",
+  "exchange": "CZCE",
+  "exchange_name": "郑州商品交易所",
+  "kind": "physical",
+  "upstream": [
+   "煤矿开采 → 洗选及铁路港运"
+  ],
+  "downstream": [
+   "燃煤电厂 → 供电供热",
+   "水泥窑与工业锅炉"
+  ],
+  "chains": [
+   [
+    "煤矿开采",
+    "洗选及铁路港运",
+    "动力煤"
+   ],
+   [
+    "动力煤",
+    "燃煤电厂",
+    "供电供热"
+   ],
+   [
+    "动力煤",
+    "水泥窑与工业锅炉"
+   ]
+  ],
+  "drivers": [
+   "电厂日耗、水电出力和港口库存如何？",
+   "期货有无成交，长协与现货是否分化？"
+  ],
+  "regions": [
+   {
+    "stage": "煤炭开采",
+    "areas": [
+     "中国山西",
+     "陕西",
+     "内蒙古"
+    ]
+   },
+   {
+    "stage": "进口供应",
+    "areas": [
+     "印度尼西亚",
+     "澳大利亚"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "郑州商品交易所 · 动力煤合约及上市资料",
+    "url": "https://www.czce.com.cn/cn/content_file/flfg/zcjywgz/pzxz/2025/10/cf887b5b1a904caeb0be8fe72e8bd1ac.pdf"
+   },
+   {
+    "title": "EIA 国际能源数据 · 能源生产与贸易",
+    "url": "https://www.eia.gov/international/data/"
+   },
+   {
+    "title": "World Mining Data 2026 · 动力煤分国产量",
+    "url": "https://www.world-mining-data.info/wmd/downloads/PDF/WMD%202026.pdf#page=191"
+   }
+  ]
+ },
+ {
+  "code": "SI",
+  "name": "工业硅",
+  "group": "硅与光伏",
+  "unit": "元/吨",
+  "exchange": "GFEX",
+  "exchange_name": "广州期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "石英石、碳质还原剂 → 矿热炉",
+   "电力"
+  ],
+  "downstream": [
+   "多晶硅 → 硅片与光伏电池",
+   "有机硅单体 → 硅橡胶",
+   "铝硅合金"
+  ],
+  "chains": [
+   [
+    "石英石、碳质还原剂",
+    "矿热炉",
+    "工业硅"
+   ],
+   [
+    "电力",
+    "工业硅"
+   ],
+   [
+    "工业硅",
+    "多晶硅",
+    "硅片与光伏电池"
+   ],
+   [
+    "工业硅",
+    "有机硅单体",
+    "硅橡胶"
+   ],
+   [
+    "工业硅",
+    "铝硅合金"
+   ]
+  ],
+  "drivers": [
+   "西南丰枯水期电价是否改变开炉量？",
+   "多晶硅与有机硅采购有无分化？"
+  ],
+  "regions": [
+   {
+    "stage": "矿热炉生产",
+    "areas": [
+     "中国新疆",
+     "云南",
+     "四川"
+    ]
+   },
+   {
+    "stage": "消费",
+    "areas": [
+     "中国光伏与有机硅产业带"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "广州期货交易所 · 工业硅合约及上市资料",
+    "url": "https://www.gfex.com.cn/gfex/gyeg/sspz.shtml"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   },
+   {
+    "title": "USGS · 2026 矿产摘要硅分册",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf"
+   }
+  ]
+ },
+ {
+  "code": "PS",
+  "name": "多晶硅",
+  "group": "硅与光伏",
+  "unit": "元/吨",
+  "exchange": "GFEX",
+  "exchange_name": "广州期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "工业硅 → 氯硅烷或硅烷 → 高纯硅沉积"
+  ],
+  "downstream": [
+   "拉晶切片 → 光伏电池 → 组件"
+  ],
+  "chains": [
+   [
+    "工业硅",
+    "氯硅烷或硅烷",
+    "高纯硅沉积",
+    "多晶硅"
+   ],
+   [
+    "多晶硅",
+    "拉晶切片",
+    "光伏电池",
+    "组件"
+   ]
+  ],
+  "drivers": [
+   "硅料检修、复产和等级结构如何？",
+   "硅片开工与硅料库存是否确认需求？"
+  ],
+  "regions": [
+   {
+    "stage": "多晶硅生产",
+    "areas": [
+     "中国内蒙古",
+     "新疆",
+     "四川"
+    ]
+   },
+   {
+    "stage": "硅片生产",
+    "areas": [
+     "中国云南",
+     "内蒙古等地"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "广州期货交易所 · 多晶硅合约及上市资料",
+    "url": "https://www.gfex.com.cn/gfex/djg/sspz.shtml"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "LC",
+  "name": "碳酸锂",
+  "group": "锂电材料",
+  "unit": "元/吨",
+  "exchange": "GFEX",
+  "exchange_name": "广州期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "锂辉石或锂云母 → 提锂",
+   "盐湖卤水 → 碳酸锂",
+   "电池黑粉 → 锂回收"
+  ],
+  "downstream": [
+   "磷酸铁锂正极 → 动力与储能电池",
+   "三元正极与其他锂盐"
+  ],
+  "chains": [
+   [
+    "锂辉石或锂云母",
+    "提锂",
+    "碳酸锂"
+   ],
+   [
+    "盐湖卤水",
+    "碳酸锂",
+    "碳酸锂"
+   ],
+   [
+    "电池黑粉",
+    "锂回收",
+    "碳酸锂"
+   ],
+   [
+    "碳酸锂",
+    "磷酸铁锂正极",
+    "动力与储能电池"
+   ],
+   [
+    "碳酸锂",
+    "三元正极与其他锂盐"
+   ]
+  ],
+  "drivers": [
+   "矿石到岸价格和盐湖季节性产量是否变化？",
+   "正极排产、仓单与现货等级价差如何？"
+  ],
+  "regions": [
+   {
+    "stage": "锂矿与盐湖",
+    "areas": [
+     "澳大利亚",
+     "智利",
+     "阿根廷"
+    ]
+   },
+   {
+    "stage": "提锂及锂盐加工",
+    "areas": [
+     "中国青海",
+     "江西",
+     "四川"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "广州期货交易所 · 碳酸锂合约及上市资料",
+    "url": "https://www.gfex.com.cn/gfex/tsl/sspz.shtml"
+   },
+   {
+    "title": "广期所 · 碳酸锂与氢氧化锂产业链",
+    "url": "https://www.gfex.com.cn/gfex/mtjj/202611/e235216ba16a4dab9582a4564fcdd4cd.shtml"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "LI",
+  "name": "氢氧化锂",
+  "group": "锂电材料",
+  "unit": "元/吨",
+  "exchange": "GFEX",
+  "exchange_name": "广州期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "锂辉石 → 焙烧浸出",
+   "碳酸锂 → 苛化转化"
+  ],
+  "downstream": [
+   "高镍三元正极 → 动力电池",
+   "润滑脂"
+  ],
+  "chains": [
+   [
+    "锂辉石",
+    "焙烧浸出",
+    "氢氧化锂"
+   ],
+   [
+    "碳酸锂",
+    "苛化转化",
+    "氢氧化锂"
+   ],
+   [
+    "氢氧化锂",
+    "高镍三元正极",
+    "动力电池"
+   ],
+   [
+    "氢氧化锂",
+    "润滑脂"
+   ]
+  ],
+  "drivers": [
+   "高镍正极订单能否消化合格电池级产品？",
+   "与碳酸锂价差能否覆盖转化成本？"
+  ],
+  "regions": [
+   {
+    "stage": "硬岩锂矿",
+    "areas": [
+     "澳大利亚",
+     "中国四川"
+    ]
+   },
+   {
+    "stage": "锂盐加工",
+    "areas": [
+     "中国四川",
+     "江西"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "广州期货交易所 · 氢氧化锂合约及上市资料",
+    "url": "https://www.gfex.com.cn/gfex/sspzli/sspz.shtml"
+   },
+   {
+    "title": "广期所 · 碳酸锂与氢氧化锂产业链",
+    "url": "https://www.gfex.com.cn/gfex/mtjj/202611/e235216ba16a4dab9582a4564fcdd4cd.shtml"
+   },
+   {
+    "title": "授权日行情字段",
+    "url": "https://tushare.pro/document/2?doc_id=138"
+   },
+   {
+    "title": "广期所氢氧化锂挂牌公告",
+    "url": "https://www.gfex.com.cn/gfex/tzts/202611/dda6bc8fcfdd4cc9b2ee3875d70ff7b1.shtml"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "PT",
+  "name": "铂",
+  "group": "贵金属",
+  "unit": "元/克",
+  "exchange": "GFEX",
+  "exchange_name": "广州期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "铂族矿 → 选矿与分离精炼",
+   "废催化器 → 回收铂"
+  ],
+  "downstream": [
+   "汽车尾气催化剂",
+   "首饰",
+   "化工与氢能催化剂"
+  ],
+  "chains": [
+   [
+    "铂族矿",
+    "选矿与分离精炼",
+    "铂"
+   ],
+   [
+    "废催化器",
+    "回收铂",
+    "铂"
+   ],
+   [
+    "铂",
+    "汽车尾气催化剂"
+   ],
+   [
+    "铂",
+    "首饰"
+   ],
+   [
+    "铂",
+    "化工与氢能催化剂"
+   ]
+  ],
+  "drivers": [
+   "南非矿山及冶炼电力是否受扰？",
+   "汽催铂钯替代、首饰与回收量如何变化？"
+  ],
+  "regions": [
+   {
+    "stage": "矿山与精炼",
+    "areas": [
+     "南非",
+     "俄罗斯",
+     "津巴布韦"
+    ]
+   },
+   {
+    "stage": "终端需求",
+    "areas": [
+     "中国",
+     "欧洲",
+     "日本"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "广州期货交易所 · 铂合约及上市资料",
+    "url": "https://www.gfex.com.cn/gfex/sspzb/sspz.shtml"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "PD",
+  "name": "钯",
+  "group": "贵金属",
+  "unit": "元/克",
+  "exchange": "GFEX",
+  "exchange_name": "广州期货交易所",
+  "kind": "physical",
+  "upstream": [
+   "镍铜伴生矿或铂族矿 → 分离精炼",
+   "报废催化器 → 钯回收"
+  ],
+  "downstream": [
+   "汽油车尾气催化剂",
+   "电子镀层与化学催化"
+  ],
+  "chains": [
+   [
+    "镍铜伴生矿或铂族矿",
+    "分离精炼",
+    "钯"
+   ],
+   [
+    "报废催化器",
+    "钯回收",
+    "钯"
+   ],
+   [
+    "钯",
+    "汽油车尾气催化剂"
+   ],
+   [
+    "钯",
+    "电子镀层与化学催化"
+   ]
+  ],
+  "drivers": [
+   "俄罗斯及南非交货是否变化？",
+   "汽油车产量、替铂配方与回收货如何？"
+  ],
+  "regions": [
+   {
+    "stage": "矿山与冶炼",
+    "areas": [
+     "俄罗斯",
+     "南非"
+    ]
+   },
+   {
+    "stage": "终端需求",
+    "areas": [
+     "中国",
+     "美国",
+     "欧洲"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "广州期货交易所 · 钯合约及上市资料",
+    "url": "https://www.gfex.com.cn/gfex/sspzp/sspz.shtml"
+   },
+   {
+    "title": "USGS 2026 矿产摘要 · 分矿种开采与加工统计",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ {
+  "code": "L_F",
+  "name": "线型低密度聚乙烯月均价",
+  "group": "聚烯烃",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "monthly_average",
+  "upstream": [
+   "石脑油或乙烷 → 乙烯",
+   "煤或甲醇 → 烯烃"
+  ],
+  "downstream": [
+   "农用棚膜",
+   "包装膜 → 日用品与工业包装"
+  ],
+  "chains": [
+   [
+    "石脑油或乙烷",
+    "乙烯",
+    "线型低密度聚乙烯"
+   ],
+   [
+    "煤或甲醇",
+    "烯烃",
+    "线型低密度聚乙烯"
+   ],
+   [
+    "线型低密度聚乙烯",
+    "农用棚膜"
+   ],
+   [
+    "线型低密度聚乙烯",
+    "包装膜",
+    "日用品与工业包装"
+   ],
+   [
+    "线型低密度聚乙烯对应合约每日结算价",
+    "线型低密度聚乙烯月均价"
+   ]
+  ],
+  "drivers": [
+   "对应实物合约在合约月份前一个月的已实现平均结算价，与最新结算价偏离多少？",
+   "装置检修与进口船货能否改变线性料供应？",
+   "棚膜订单及库存是否反映季节需求？"
+  ],
+  "regions": [
+   {
+    "stage": "乙烯聚合",
+    "areas": [
+     "中国沿海",
+     "中东"
+    ]
+   },
+   {
+    "stage": "薄膜加工",
+    "areas": [
+     "中国华东",
+     "华南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大商所 · 线型低密度聚乙烯月均价期货合约",
+    "url": "https://www.dce.com.cn/dce/channel/list/7000117.html"
+   },
+   {
+    "title": "大连商品交易所 · 线型低密度聚乙烯合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487342/487346/1498988/index.html"
+   },
+   {
+    "title": "欧盟联合研究中心 · 大宗有机化工原料及工艺",
+    "url": "https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/JRC109279_LVOC_Bref.pdf"
+   }
+  ]
+ },
+ {
+  "code": "V_F",
+  "name": "聚氯乙烯月均价",
+  "group": "聚烯烃",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "monthly_average",
+  "upstream": [
+   "电石或乙烯 → 氯乙烯",
+   "氯碱联产"
+  ],
+  "downstream": [
+   "管材管件 → 建筑市政",
+   "型材 → 门窗"
+  ],
+  "chains": [
+   [
+    "电石或乙烯",
+    "氯乙烯",
+    "聚氯乙烯"
+   ],
+   [
+    "氯碱联产",
+    "聚氯乙烯"
+   ],
+   [
+    "聚氯乙烯",
+    "管材管件",
+    "建筑市政"
+   ],
+   [
+    "聚氯乙烯",
+    "型材",
+    "门窗"
+   ],
+   [
+    "聚氯乙烯对应合约每日结算价",
+    "聚氯乙烯月均价"
+   ]
+  ],
+  "drivers": [
+   "对应实物合约在合约月份前一个月的已实现平均结算价，与最新结算价偏离多少？",
+   "电石成本与氯碱综合利润是否改变开工？",
+   "管材订单和厂库能否确认需求？"
+  ],
+  "regions": [
+   {
+    "stage": "电石法生产",
+    "areas": [
+     "内蒙古",
+     "新疆"
+    ]
+   },
+   {
+    "stage": "乙烯法生产",
+    "areas": [
+     "中国沿海"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大商所 · 聚氯乙烯月均价期货合约",
+    "url": "https://www.dce.com.cn/dce/channel/list/7000118.html"
+   },
+   {
+    "title": "大连商品交易所 · 聚氯乙烯合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487369/487373/1499103/index.html"
+   },
+   {
+    "title": "欧盟联合研究中心 · 大宗有机化工原料及工艺",
+    "url": "https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/JRC109279_LVOC_Bref.pdf"
+   }
+  ]
+ },
+ {
+  "code": "PP_F",
+  "name": "聚丙烯月均价",
+  "group": "聚烯烃",
+  "unit": "元/吨",
+  "exchange": "DCE",
+  "exchange_name": "大连商品交易所",
+  "kind": "monthly_average",
+  "upstream": [
+   "丙烷脱氢或石脑油裂解 → 丙烯",
+   "煤或甲醇 → 烯烃"
+  ],
+  "downstream": [
+   "拉丝料 → 塑编袋",
+   "注塑料 → 家电与汽车部件",
+   "熔喷无纺布"
+  ],
+  "chains": [
+   [
+    "丙烷脱氢或石脑油裂解",
+    "丙烯",
+    "聚丙烯"
+   ],
+   [
+    "煤或甲醇",
+    "烯烃",
+    "聚丙烯"
+   ],
+   [
+    "聚丙烯",
+    "拉丝料",
+    "塑编袋"
+   ],
+   [
+    "聚丙烯",
+    "注塑料",
+    "家电与汽车部件"
+   ],
+   [
+    "聚丙烯",
+    "熔喷无纺布"
+   ],
+   [
+    "聚丙烯对应合约每日结算价",
+    "聚丙烯月均价"
+   ]
+  ],
+  "drivers": [
+   "对应实物合约在合约月份前一个月的已实现平均结算价，与最新结算价偏离多少？",
+   "丙烷、甲醇等不同工艺利润是否改变排产？",
+   "拉丝料与共聚料需求是否分化？"
+  ],
+  "regions": [
+   {
+    "stage": "丙烯聚合",
+    "areas": [
+     "中国东部沿海",
+     "中东"
+    ]
+   },
+   {
+    "stage": "塑编注塑加工",
+    "areas": [
+     "中国华东",
+     "华南"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "大商所 · 聚丙烯月均价期货合约",
+    "url": "https://www.dce.com.cn/dce/channel/list/7000119.html"
+   },
+   {
+    "title": "大连商品交易所 · 聚丙烯合约及上市资料",
+    "url": "https://www.dce.com.cn/dalianshangpin/sspz/487396/487400/1499431/index.html"
+   },
+   {
+    "title": "欧盟联合研究中心 · 大宗有机化工原料及工艺",
+    "url": "https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/JRC109279_LVOC_Bref.pdf"
+   },
+   {
+    "title": "授权日行情字段",
+    "url": "https://tushare.pro/document/2?doc_id=138"
+   },
+   {
+    "title": "证监会月均价期货注册公告",
+    "url": "https://www.csrc.gov.cn/csrc/c100028/c7573295/content.shtml"
+   }
+  ]
+ }
+]

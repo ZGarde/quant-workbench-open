@@ -1,0 +1,2292 @@
+{
+ "I": {
+  "nodes": [
+   {
+    "id": "yandi",
+    "name": "西澳扬迪铁矿",
+    "lat": -22.72,
+    "lon": 119.04,
+    "role": "矿区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-22.72&lng=119.04&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port955",
+    "name": "黑德兰港",
+    "lat": -20.331,
+    "lon": 118.564,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-20.331&lng=118.564&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1069",
+    "name": "青岛港",
+    "lat": 36.027,
+    "lon": 120.223,
+    "role": "卸港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=36.027&lng=120.223&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "yandi",
+    "to": "port955",
+    "label": "铁矿石铁路集港",
+    "source_url": "https://www.bhp.com/what-we-do/global-locations/australia/western-australia/yandi",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "port955",
+    "to": "port1069",
+    "label": "西澳至青岛铁矿石运价参考航线",
+    "source_url": "https://www.balticexchange.com/en/data-services/Circulars/market-announcements-/category-a/2020/circular-33-20---dry-bci-family-c5-index-specification-change-.html",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "RB": {
+  "nodes": [
+   {
+    "id": "yandi",
+    "name": "西澳扬迪铁矿",
+    "lat": -22.72,
+    "lon": 119.04,
+    "role": "矿区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-22.72&lng=119.04&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port955",
+    "name": "黑德兰港",
+    "lat": -20.331,
+    "lon": 118.564,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-20.331&lng=118.564&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1069",
+    "name": "青岛港",
+    "lat": 36.027,
+    "lon": 120.223,
+    "role": "卸港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=36.027&lng=120.223&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "yandi",
+    "to": "port955",
+    "label": "铁矿石铁路集港",
+    "source_url": "https://www.bhp.com/what-we-do/global-locations/australia/western-australia/yandi",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "port955",
+    "to": "port1069",
+    "label": "西澳至青岛铁矿石运价参考航线",
+    "source_url": "https://www.balticexchange.com/en/data-services/Circulars/market-announcements-/category-a/2020/circular-33-20---dry-bci-family-c5-index-specification-change-.html",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "HC": {
+  "nodes": [
+   {
+    "id": "yandi",
+    "name": "西澳扬迪铁矿",
+    "lat": -22.72,
+    "lon": 119.04,
+    "role": "矿区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-22.72&lng=119.04&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port955",
+    "name": "黑德兰港",
+    "lat": -20.331,
+    "lon": 118.564,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-20.331&lng=118.564&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1069",
+    "name": "青岛港",
+    "lat": 36.027,
+    "lon": 120.223,
+    "role": "卸港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=36.027&lng=120.223&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "yandi",
+    "to": "port955",
+    "label": "铁矿石铁路集港",
+    "source_url": "https://www.bhp.com/what-we-do/global-locations/australia/western-australia/yandi",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "port955",
+    "to": "port1069",
+    "label": "西澳至青岛铁矿石运价参考航线",
+    "source_url": "https://www.balticexchange.com/en/data-services/Circulars/market-announcements-/category-a/2020/circular-33-20---dry-bci-family-c5-index-specification-change-.html",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "SC": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "FU": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "LU": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "BU": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "TA": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "PX": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "EG": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "L": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "L_F": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "PP": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "PP_F": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "EB": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "PG": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "BZ": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "PF": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "PR": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "BR": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "PL": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "V": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "V_F": {
+  "nodes": [
+   {
+    "id": "port1091",
+    "name": "拉斯坦努拉港",
+    "lat": 26.672,
+    "lon": 50.123,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.672&lng=50.123&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "hormuz",
+    "name": "霍尔木兹海峡",
+    "lat": 26.55,
+    "lon": 56.28,
+    "role": "海峡",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=26.55&lng=56.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "east_asia",
+    "name": "东亚炼厂市场",
+    "lat": 32.0,
+    "lon": 121.0,
+    "role": "消费区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=32.0&lng=121.0&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port824",
+    "name": "宁波港",
+    "lat": 29.921,
+    "lon": 121.882,
+    "role": "观测港口",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.921&lng=121.882&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1091",
+    "to": "hormuz",
+    "label": "波斯湾原油海运通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "hormuz",
+    "to": "east_asia",
+    "label": "途经海峡销往东亚的代表通道",
+    "source_url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "B": {
+  "nodes": [
+   {
+    "id": "mato",
+    "name": "巴西马托格罗索州",
+    "lat": -12.5,
+    "lon": -55.7,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-12.5&lng=-55.7&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1160",
+    "name": "桑托斯港",
+    "lat": -23.917,
+    "lon": -46.337,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-23.917&lng=-46.337&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1188",
+    "name": "上海港",
+    "lat": 31.192,
+    "lon": 121.644,
+    "role": "卸港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=31.192&lng=121.644&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "mato",
+    "to": "port1160",
+    "label": "巴西大豆陆运集港",
+    "source_url": "https://agtransport.usda.gov/stories/s/Grain-Transportation-Costs-and-Competitiveness/483u-we6d/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "port1160",
+    "to": "port1188",
+    "label": "巴西至中国的大豆运费参考线路",
+    "source_url": "https://agtransport.usda.gov/stories/s/Grain-Transportation-Costs-and-Competitiveness/483u-we6d/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "M": {
+  "nodes": [
+   {
+    "id": "mato",
+    "name": "巴西马托格罗索州",
+    "lat": -12.5,
+    "lon": -55.7,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-12.5&lng=-55.7&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1160",
+    "name": "桑托斯港",
+    "lat": -23.917,
+    "lon": -46.337,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-23.917&lng=-46.337&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1188",
+    "name": "上海港",
+    "lat": 31.192,
+    "lon": 121.644,
+    "role": "卸港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=31.192&lng=121.644&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "mato",
+    "to": "port1160",
+    "label": "巴西大豆陆运集港",
+    "source_url": "https://agtransport.usda.gov/stories/s/Grain-Transportation-Costs-and-Competitiveness/483u-we6d/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "port1160",
+    "to": "port1188",
+    "label": "巴西至中国的大豆运费参考线路",
+    "source_url": "https://agtransport.usda.gov/stories/s/Grain-Transportation-Costs-and-Competitiveness/483u-we6d/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "Y": {
+  "nodes": [
+   {
+    "id": "mato",
+    "name": "巴西马托格罗索州",
+    "lat": -12.5,
+    "lon": -55.7,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-12.5&lng=-55.7&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1160",
+    "name": "桑托斯港",
+    "lat": -23.917,
+    "lon": -46.337,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-23.917&lng=-46.337&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1188",
+    "name": "上海港",
+    "lat": 31.192,
+    "lon": 121.644,
+    "role": "卸港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=31.192&lng=121.644&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "mato",
+    "to": "port1160",
+    "label": "巴西大豆陆运集港",
+    "source_url": "https://agtransport.usda.gov/stories/s/Grain-Transportation-Costs-and-Competitiveness/483u-we6d/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "port1160",
+    "to": "port1188",
+    "label": "巴西至中国的大豆运费参考线路",
+    "source_url": "https://agtransport.usda.gov/stories/s/Grain-Transportation-Costs-and-Competitiveness/483u-we6d/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "CU": {
+  "nodes": [
+   {
+    "id": "escondida",
+    "name": "智利埃斯孔迪达铜矿",
+    "lat": -24.27,
+    "lon": -69.07,
+    "role": "矿区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-24.27&lng=-69.07&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "coloso",
+    "name": "科洛索港",
+    "lat": -23.76,
+    "lon": -70.47,
+    "role": "精矿装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-23.76&lng=-70.47&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port56",
+    "name": "安托法加斯塔港",
+    "lat": -23.651,
+    "lon": -70.405,
+    "role": "阴极铜装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-23.651&lng=-70.405&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "escondida",
+    "to": "coloso",
+    "label": "铜精矿经管线入港",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526354647/bhp-20260630.htm",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "escondida",
+    "to": "port56",
+    "label": "阴极铜经铁路入港",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526354647/bhp-20260630.htm",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "BC": {
+  "nodes": [
+   {
+    "id": "escondida",
+    "name": "智利埃斯孔迪达铜矿",
+    "lat": -24.27,
+    "lon": -69.07,
+    "role": "矿区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-24.27&lng=-69.07&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "coloso",
+    "name": "科洛索港",
+    "lat": -23.76,
+    "lon": -70.47,
+    "role": "精矿装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-23.76&lng=-70.47&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port56",
+    "name": "安托法加斯塔港",
+    "lat": -23.651,
+    "lon": -70.405,
+    "role": "阴极铜装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-23.651&lng=-70.405&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "escondida",
+    "to": "coloso",
+    "label": "铜精矿经管线入港",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526354647/bhp-20260630.htm",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "escondida",
+    "to": "port56",
+    "label": "阴极铜经铁路入港",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526354647/bhp-20260630.htm",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "AL": {
+  "nodes": [
+   {
+    "id": "weipa",
+    "name": "韦帕铝土矿港区",
+    "lat": -12.68,
+    "lon": 141.88,
+    "role": "产区和装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-12.68&lng=141.88&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "gladstone",
+    "name": "格拉德斯通氧化铝厂",
+    "lat": -23.84,
+    "lon": 151.28,
+    "role": "精炼地",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-23.84&lng=151.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "weipa",
+    "to": "gladstone",
+    "label": "澳大利亚铝土矿沿岸运输至氧化铝厂",
+    "source_url": "https://www.bitre.gov.au/sites/default/files/documents/bitre_rr154.pdf",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "AO": {
+  "nodes": [
+   {
+    "id": "weipa",
+    "name": "韦帕铝土矿港区",
+    "lat": -12.68,
+    "lon": 141.88,
+    "role": "产区和装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-12.68&lng=141.88&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "gladstone",
+    "name": "格拉德斯通氧化铝厂",
+    "lat": -23.84,
+    "lon": 151.28,
+    "role": "精炼地",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-23.84&lng=151.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "weipa",
+    "to": "gladstone",
+    "label": "澳大利亚铝土矿沿岸运输至氧化铝厂",
+    "source_url": "https://www.bitre.gov.au/sites/default/files/documents/bitre_rr154.pdf",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "AD": {
+  "nodes": [
+   {
+    "id": "weipa",
+    "name": "韦帕铝土矿港区",
+    "lat": -12.68,
+    "lon": 141.88,
+    "role": "产区和装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-12.68&lng=141.88&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "gladstone",
+    "name": "格拉德斯通氧化铝厂",
+    "lat": -23.84,
+    "lon": 151.28,
+    "role": "精炼地",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-23.84&lng=151.28&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "weipa",
+    "to": "gladstone",
+    "label": "澳大利亚铝土矿沿岸运输至氧化铝厂",
+    "source_url": "https://www.bitre.gov.au/sites/default/files/documents/bitre_rr154.pdf",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "JM": {
+  "nodes": [
+   {
+    "id": "bowen",
+    "name": "澳洲鲍恩盆地炼焦煤矿区",
+    "lat": -22.45,
+    "lon": 148.3,
+    "role": "矿区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-22.45&lng=148.3&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port458",
+    "name": "海波因特港",
+    "lat": -21.281,
+    "lon": 149.287,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-21.281&lng=149.287&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "bowen",
+    "to": "port458",
+    "label": "澳洲炼焦煤矿至出口码头（焦炭的原料）",
+    "source_url": "https://www.bhp.com/what-we-do/global-locations/australia/queensland/hay-point",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "J": {
+  "nodes": [
+   {
+    "id": "bowen",
+    "name": "澳洲鲍恩盆地炼焦煤矿区",
+    "lat": -22.45,
+    "lon": 148.3,
+    "role": "矿区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-22.45&lng=148.3&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port458",
+    "name": "海波因特港",
+    "lat": -21.281,
+    "lon": 149.287,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-21.281&lng=149.287&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "bowen",
+    "to": "port458",
+    "label": "澳洲炼焦煤矿至出口码头（焦炭的原料）",
+    "source_url": "https://www.bhp.com/what-we-do/global-locations/australia/queensland/hay-point",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "C": {
+  "nodes": [
+   {
+    "id": "cornbelt",
+    "name": "美国中西部玉米带",
+    "lat": 41.6,
+    "lon": -91.2,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=41.6&lng=-91.2&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "mississippi",
+    "name": "密西西比河粮运通道",
+    "lat": 38.69,
+    "lon": -90.18,
+    "role": "内河",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=38.69&lng=-90.18&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port812",
+    "name": "新奥尔良港",
+    "lat": 29.93,
+    "lon": -90.131,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.93&lng=-90.131&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "cornbelt",
+    "to": "mississippi",
+    "label": "美中西部玉米入内河驳运",
+    "source_url": "https://www.ams.usda.gov/services/transportation-analysis/barge",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "mississippi",
+    "to": "port812",
+    "label": "驳船运粮至新奥尔良出口港群",
+    "source_url": "https://www.ams.usda.gov/sites/default/files/NewOrleansPort.pdf",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "CS": {
+  "nodes": [
+   {
+    "id": "cornbelt",
+    "name": "美国中西部玉米带",
+    "lat": 41.6,
+    "lon": -91.2,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=41.6&lng=-91.2&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "mississippi",
+    "name": "密西西比河粮运通道",
+    "lat": 38.69,
+    "lon": -90.18,
+    "role": "内河",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=38.69&lng=-90.18&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port812",
+    "name": "新奥尔良港",
+    "lat": 29.93,
+    "lon": -90.131,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.93&lng=-90.131&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "cornbelt",
+    "to": "mississippi",
+    "label": "美中西部玉米入内河驳运",
+    "source_url": "https://www.ams.usda.gov/services/transportation-analysis/barge",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   },
+   {
+    "from": "mississippi",
+    "to": "port812",
+    "label": "驳船运粮至新奥尔良出口港群",
+    "source_url": "https://www.ams.usda.gov/sites/default/files/NewOrleansPort.pdf",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "WH": {
+  "nodes": [
+   {
+    "id": "lewiston",
+    "name": "刘易斯顿粮食集运港",
+    "lat": 46.42,
+    "lon": -117.02,
+    "role": "内河装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=46.42&lng=-117.02&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port993",
+    "name": "美国波特兰港",
+    "lat": 45.595,
+    "lon": -122.736,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=45.595&lng=-122.736&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "lewiston",
+    "to": "port993",
+    "label": "美国西北部小麦驳运出口通道",
+    "source_url": "https://www.ams.usda.gov/sites/default/files/media/GTR10102024.pdf",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "PM": {
+  "nodes": [
+   {
+    "id": "lewiston",
+    "name": "刘易斯顿粮食集运港",
+    "lat": 46.42,
+    "lon": -117.02,
+    "role": "内河装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=46.42&lng=-117.02&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port993",
+    "name": "美国波特兰港",
+    "lat": 45.595,
+    "lon": -122.736,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=45.595&lng=-122.736&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "lewiston",
+    "to": "port993",
+    "label": "美国西北部小麦驳运出口通道",
+    "source_url": "https://www.ams.usda.gov/sites/default/files/media/GTR10102024.pdf",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "P": {
+  "nodes": [
+   {
+    "id": "sabah",
+    "name": "马来西亚沙巴油棕产区",
+    "lat": 5.18,
+    "lon": 117.95,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=5.18&lng=117.95&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port628",
+    "name": "拿笃港",
+    "lat": 5.021,
+    "lon": 118.36,
+    "role": "加工与装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=5.021&lng=118.36&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "sabah",
+    "to": "port628",
+    "label": "沙巴油棕产区至拿笃棕榈油加工港区",
+    "source_url": "https://www.investsabah.gov.my/sectors/agribusiness/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "SR": {
+  "nodes": [
+   {
+    "id": "saopaulo",
+    "name": "巴西圣保罗州甘蔗产区",
+    "lat": -21.17,
+    "lon": -47.81,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-21.17&lng=-47.81&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1160",
+    "name": "桑托斯港",
+    "lat": -23.917,
+    "lon": -46.337,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-23.917&lng=-46.337&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "saopaulo",
+    "to": "port1160",
+    "label": "巴西糖业产区经桑托斯港出口的代表通道",
+    "source_url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Brazilian+Sugar+Production+and+the+Logistical+Bottlenecks+for+Exports+-+Marketing+Year+2023-24_Brasilia_Brazil_BR2023-0035.pdf",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "CF": {
+  "nodes": [
+   {
+    "id": "texas",
+    "name": "美国得州高平原棉区",
+    "lat": 33.6,
+    "lon": -101.86,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=33.6&lng=-101.86&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port481",
+    "name": "休斯敦港",
+    "lat": 29.72,
+    "lon": -95.14,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.72&lng=-95.14&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "texas",
+    "to": "port481",
+    "label": "美国棉花产区及代表性集装箱出口港",
+    "source_url": "https://downloads.regulations.gov/DOT-OST-2024-0047-0012/attachment_1.pdf",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "CY": {
+  "nodes": [
+   {
+    "id": "texas",
+    "name": "美国得州高平原棉区",
+    "lat": 33.6,
+    "lon": -101.86,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=33.6&lng=-101.86&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port481",
+    "name": "休斯敦港",
+    "lat": 29.72,
+    "lon": -95.14,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=29.72&lng=-95.14&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "texas",
+    "to": "port481",
+    "label": "美国棉花产区及代表性集装箱出口港",
+    "source_url": "https://downloads.regulations.gov/DOT-OST-2024-0047-0012/attachment_1.pdf",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "RU": {
+  "nodes": [
+   {
+    "id": "hatyai",
+    "name": "泰国宋卡橡胶产区",
+    "lat": 6.92,
+    "lon": 100.4,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=6.92&lng=100.4&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1211",
+    "name": "宋卡港",
+    "lat": 7.229,
+    "lon": 100.571,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=7.229&lng=100.571&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "hatyai",
+    "to": "port1211",
+    "label": "泰南产区经宋卡港外运天然橡胶",
+    "source_url": "https://www.adb.org/sites/default/files/publication/873561/imt-growth-triangle-economic-corridors-thailand.pdf",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "NR": {
+  "nodes": [
+   {
+    "id": "hatyai",
+    "name": "泰国宋卡橡胶产区",
+    "lat": 6.92,
+    "lon": 100.4,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=6.92&lng=100.4&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1211",
+    "name": "宋卡港",
+    "lat": 7.229,
+    "lon": 100.571,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=7.229&lng=100.571&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "hatyai",
+    "to": "port1211",
+    "label": "泰南产区经宋卡港外运天然橡胶",
+    "source_url": "https://www.adb.org/sites/default/files/publication/873561/imt-growth-triangle-economic-corridors-thailand.pdf",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "NI": {
+  "nodes": [
+   {
+    "id": "wedabay",
+    "name": "印尼韦达湾镍矿区",
+    "lat": 0.49,
+    "lon": 127.95,
+    "role": "矿区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=0.49&lng=127.95&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "iwip",
+    "name": "韦达湾工业园",
+    "lat": 0.47,
+    "lon": 127.92,
+    "role": "冶炼地",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=0.47&lng=127.92&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "wedabay",
+    "to": "iwip",
+    "label": "韦达湾镍矿供园区镍铁冶炼厂",
+    "source_url": "https://www.eramet.com/en/activities/products/nickel/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "SS": {
+  "nodes": [
+   {
+    "id": "wedabay",
+    "name": "印尼韦达湾镍矿区",
+    "lat": 0.49,
+    "lon": 127.95,
+    "role": "矿区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=0.49&lng=127.95&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "iwip",
+    "name": "韦达湾工业园",
+    "lat": 0.47,
+    "lon": 127.92,
+    "role": "冶炼地",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=0.47&lng=127.92&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "wedabay",
+    "to": "iwip",
+    "label": "韦达湾镍矿供园区镍铁冶炼厂",
+    "source_url": "https://www.eramet.com/en/activities/products/nickel/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "LC": {
+  "nodes": [
+   {
+    "id": "greenbushes",
+    "name": "格林布什锂辉石矿",
+    "lat": -33.87,
+    "lon": 116.06,
+    "role": "矿区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-33.87&lng=116.06&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "kwinana",
+    "name": "奎纳纳氢氧化锂厂",
+    "lat": -32.23,
+    "lon": 115.77,
+    "role": "精炼地",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-32.23&lng=115.77&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "greenbushes",
+    "to": "kwinana",
+    "label": "锂辉石精矿至氢氧化锂加工厂；供锂盐链对照",
+    "source_url": "https://tlea.com.au/our-business/operations/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "LI": {
+  "nodes": [
+   {
+    "id": "greenbushes",
+    "name": "格林布什锂辉石矿",
+    "lat": -33.87,
+    "lon": 116.06,
+    "role": "矿区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-33.87&lng=116.06&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "kwinana",
+    "name": "奎纳纳氢氧化锂厂",
+    "lat": -32.23,
+    "lon": 115.77,
+    "role": "精炼地",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-32.23&lng=115.77&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "greenbushes",
+    "to": "kwinana",
+    "label": "锂辉石精矿至氢氧化锂加工厂；供锂盐链对照",
+    "source_url": "https://tlea.com.au/our-business/operations/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "ZC": {
+  "nodes": [
+   {
+    "id": "hunter",
+    "name": "澳大利亚猎人谷煤田",
+    "lat": -32.4,
+    "lon": 150.91,
+    "role": "矿区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-32.4&lng=150.91&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port816",
+    "name": "澳大利亚纽卡斯尔港",
+    "lat": -32.894,
+    "lon": 151.758,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-32.894&lng=151.758&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "hunter",
+    "to": "port816",
+    "label": "猎人谷煤炭铁路至纽卡斯尔煤码头",
+    "source_url": "https://pwcs.com.au/about/what-we-do",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "RS": {
+  "nodes": [
+   {
+    "id": "canada_prairies",
+    "name": "加拿大草原油菜带",
+    "lat": 52.12,
+    "lon": -106.65,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=52.12&lng=-106.65&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1350",
+    "name": "温哥华港",
+    "lat": 49.29,
+    "lon": -123.029,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=49.29&lng=-123.029&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "canada_prairies",
+    "to": "port1350",
+    "label": "加拿大草原油菜籽经温哥华港出口",
+    "source_url": "https://www.edc.ca/en/article/canada-canola-value-chain.html",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "RM": {
+  "nodes": [
+   {
+    "id": "canada_prairies",
+    "name": "加拿大草原油菜带",
+    "lat": 52.12,
+    "lon": -106.65,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=52.12&lng=-106.65&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1350",
+    "name": "温哥华港",
+    "lat": 49.29,
+    "lon": -123.029,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=49.29&lng=-123.029&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "canada_prairies",
+    "to": "port1350",
+    "label": "加拿大草原油菜籽经温哥华港出口",
+    "source_url": "https://www.edc.ca/en/article/canada-canola-value-chain.html",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "OI": {
+  "nodes": [
+   {
+    "id": "canada_prairies",
+    "name": "加拿大草原油菜带",
+    "lat": 52.12,
+    "lon": -106.65,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=52.12&lng=-106.65&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1350",
+    "name": "温哥华港",
+    "lat": 49.29,
+    "lon": -123.029,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=49.29&lng=-123.029&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "canada_prairies",
+    "to": "port1350",
+    "label": "加拿大草原油菜籽经温哥华港出口",
+    "source_url": "https://www.edc.ca/en/article/canada-canola-value-chain.html",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "LG": {
+  "nodes": [
+   {
+    "id": "nz_bay",
+    "name": "新西兰丰盛湾林区",
+    "lat": -38.42,
+    "lon": 176.6,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-38.42&lng=176.6&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1278",
+    "name": "陶朗加港",
+    "lat": -37.66,
+    "lon": 176.185,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-37.66&lng=176.185&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "nz_bay",
+    "to": "port1278",
+    "label": "新西兰原木等林产品经陶朗加装船",
+    "source_url": "https://www.port-tauranga.co.nz/about-port-of-tauranga/our-business-commodities/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "FB": {
+  "nodes": [
+   {
+    "id": "nz_bay",
+    "name": "新西兰丰盛湾林区",
+    "lat": -38.42,
+    "lon": 176.6,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-38.42&lng=176.6&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1278",
+    "name": "陶朗加港",
+    "lat": -37.66,
+    "lon": 176.185,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-37.66&lng=176.185&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "nz_bay",
+    "to": "port1278",
+    "label": "新西兰原木等林产品经陶朗加装船",
+    "source_url": "https://www.port-tauranga.co.nz/about-port-of-tauranga/our-business-commodities/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "BB": {
+  "nodes": [
+   {
+    "id": "nz_bay",
+    "name": "新西兰丰盛湾林区",
+    "lat": -38.42,
+    "lon": 176.6,
+    "role": "产区",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-38.42&lng=176.6&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1278",
+    "name": "陶朗加港",
+    "lat": -37.66,
+    "lon": 176.185,
+    "role": "装港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=-37.66&lng=176.185&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "nz_bay",
+    "to": "port1278",
+    "label": "新西兰原木等林产品经陶朗加装船",
+    "source_url": "https://www.port-tauranga.co.nz/about-port-of-tauranga/our-business-commodities/",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ },
+ "EC": {
+  "nodes": [
+   {
+    "id": "port1188",
+    "name": "上海港",
+    "lat": 31.192,
+    "lon": 121.644,
+    "role": "卸港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=31.192&lng=121.644&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   },
+   {
+    "id": "port1114",
+    "name": "鹿特丹港",
+    "lat": 51.922,
+    "lon": 4.215,
+    "role": "基本港",
+    "imagery_url": "https://browser.dataspace.copernicus.eu/?lat=51.922&lng=4.215&zoom=11&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&date=latest"
+   }
+  ],
+  "routes": [
+   {
+    "from": "port1188",
+    "to": "port1114",
+    "label": "上海至北欧基本港示例，实际航路依航司",
+    "source_url": "https://en.sse.net.cn/indices/intro_scfistt.htm",
+    "kind": "示意通道",
+    "note": "连接产业链参考地点，线段不表示在途船舶或实际轨迹。"
+   }
+  ]
+ }
+}

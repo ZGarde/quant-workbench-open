@@ -1,0 +1,30 @@
+.codex-deliveries-panel .panel-head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.codex-delivery-card{border:1px solid #d6e2e4;border-radius:12px;padding:22px;margin:18px 0;background:#fff}
+.codex-delivery-card.is-unread{border-left:4px solid #127e73}
+.codex-delivery-title{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.codex-delivery-title h3{margin:0;font-size:1.16rem;overflow-wrap:anywhere}
+.codex-delivery-unread,.codex-delivery-read{white-space:nowrap;font-size:.85rem;border-radius:20px;padding:4px 10px}
+.codex-delivery-unread{background:#e7f6f0;color:#0b695f}
+.codex-delivery-read{color:#59717b;background:#f1f5f6}
+.codex-delivery-summary{white-space:pre-line;overflow-wrap:anywhere;line-height:1.7}
+.codex-delivery-status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
+.codex-delivery-status>div{padding:14px;background:#f3f7f8;border-radius:8px}
+.codex-delivery-status dt{color:#59717b;font-size:.9rem;margin-bottom:8px}
+.codex-delivery-status dd{margin:0;font-weight:600;line-height:1.5;overflow-wrap:anywhere}
+.codex-delivery-readiness{display:flex;flex-direction:column;gap:6px;line-height:1.7}
+.codex-delivery-blockers{background:#fff9eb;border:1px solid #e7d5a4;border-radius:8px;padding:15px 18px;line-height:1.7}
+.codex-delivery-blockers ul{margin:8px 0 0;padding-left:24px}
+.codex-delivery-warning{color:#875d10;line-height:1.6;overflow-wrap:anywhere}
+.codex-delivery-artifacts{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+.codex-delivery-artifact{display:flex;flex-direction:column;gap:7px;max-width:100%}
+.codex-delivery-artifact small{color:#875d10;max-width:360px;overflow-wrap:anywhere}
+.codex-delivery-file-unavailable{padding:8px 10px;border:1px dashed #bccbce;border-radius:6px;color:#647881}
+.codex-delivery-actions{flex-wrap:wrap;margin:16px 0}
+.codex-delivery-card summary,.codex-delivery-help summary{cursor:pointer;color:#356b72;line-height:1.6}
+.codex-delivery-paths{display:grid;grid-template-columns:minmax(100px,160px) minmax(0,1fr);gap:8px 16px;font-size:.88rem;padding:14px;background:#f8fafb;border-radius:8px}
+.codex-delivery-paths dt{color:#59717b}
+.codex-delivery-paths dd{margin:0;overflow-wrap:anywhere;user-select:text}
+.codex-delivery-help{margin-top:22px}
+.codex-delivery-help p{line-height:1.8;color:#59717b}
+#codex-delivery-badge.has-unread{background:#e7f6f0;border-color:#127e73;color:#0b695f;font-weight:600}
+@media(max-width:760px){.codex-delivery-status{grid-template-columns:1fr}.codex-delivery-card{padding:16px}.codex-delivery-paths{grid-template-columns:1fr;gap:4px}.codex-delivery-paths dd{margin-bottom:12px}.codex-delivery-title{align-items:flex-start}}
