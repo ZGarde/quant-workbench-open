@@ -1,0 +1,18 @@
+.market-pane { font-variant-numeric:tabular-nums; min-width:0 }
+.market-pane .md-note { color:var(--muted,#536860); margin:12px 0; line-height:1.65; font-size:.88rem }
+.market-pane .md-field { display:inline-flex; flex-wrap:wrap; align-items:center; gap:9px; margin:8px 16px 7px 0; font-weight:600; color:var(--green,#125942) }
+.market-pane :is(input, select, button) { font:inherit; font-size:.88rem; border:1px solid #bac9bb; background:#fff; border-radius:5px; padding:6px 9px; color:inherit }
+.market-pane .md-button { color:#125942; margin:4px 7px 4px 0; cursor:pointer }
+.market-pane :is(input, select,button):focus-visible { outline:2px solid #34826a; outline-offset:2px }
+.market-pane .md-scroll { max-height:48vh; overflow:auto; margin:12px 0 }
+.market-pane .md-scroll table { width:100%; border-collapse:separate; border-spacing:0; font-size:.9rem }
+.market-pane :is(th,td) { text-align:left; white-space:nowrap; padding:9px 12px; border-bottom:1px solid var(--line,#d7ddd5) }
+.market-pane th { background:#f1f5f0; color:#375449; position:sticky; top:0 }
+.market-pane input[type=number] { width:7em }
+.market-pane .md-details { padding:12px 0; border-top:1px solid var(--line,#d7ddd5) }
+.market-pane .md-details summary { color:#173d31; font-weight:600; cursor:pointer }
+.market-pane .md-details code { display:block; margin-top:10px; overflow-wrap:anywhere; color:#4b5953 }
+.market-pane .md-details a { color:var(--green,#125942); text-underline-offset:3px; font-size:.86rem }
+.market-pane .md-details button { margin-left:14px }
+.market-pane .md-output { display:inline-block; padding:6px 9px; border-left:3px solid #96b89d; font-weight:600; color:#214934 }
+.market-pane input[type=file] { max-width:100% }

@@ -1,0 +1,6 @@
+{
+  "cash": 100000,
+  "lookback": 20,
+  "topN": 5,
+  "intervalWeeks": 2
+}

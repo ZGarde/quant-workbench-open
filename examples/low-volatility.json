@@ -1,0 +1,11 @@
+{
+  "cash": 100000,
+  "lookback": 20,
+  "topN": 3,
+  "intervalWeeks": 1,
+  "rule": {
+    "score": {"metric":"volatilityPct","days":20},
+    "direction":"asc",
+    "filters":[{"indicator":{"metric":"maGapPct","days":20},"op":">","value":0}]
+  }
+}
