@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>策略试验台 · 本地量化工作台</title>
+  <link rel="stylesheet" href="preview.css">
+  <link rel="stylesheet" href="modules.css">
+  <link rel="stylesheet" href="market.css">
+  <link rel="stylesheet" href="paper.css">
+  <script defer src="strategy-kit.js"></script>
+  <script defer src="parser.js"></script>
+  <script defer src="engine.js"></script>
+  <script defer src="market.js"></script>
+  <script defer src="market-ui.js"></script>
+  <script defer src="paper.js"></script>
+  <script defer src="paper-ui.js"></script>
+  <script defer src="modules.js"></script>
+  <script defer src="preview.js"></script>
+</head>
+<body>
+  <header><div class="brand"><i aria-hidden="true"></i>策略试验台</div><span class="header-meta">独立工作台 <b>·</b> 本机计算</span></header>
+  <main>
+    <div class="page-title"><div><h1>用中文创建策略</h1><p>写下选股和调仓规则，比较各个版本，再查看每笔交易为什么发生。</p></div><span class="tag" id="source-label">合成演示行情</span></div>
+    <div class="workspace">
+      <aside>
+        <section class="panel editor">
+          <h2>策略草稿</h2>
+          <label for="idea">你的想法</label>
+          <textarea id="idea" rows="4" spellcheck="false">用十万元，每周选过去二十个交易日涨幅最高的五只沪深主板股票，按下一交易日开盘买入。</textarea>
+          <div class="tools"><button id="example" class="link">载入初始示例</button><button id="variant" class="link" hidden>试试双周调仓</button></div>
+          <div class="compose-actions"><button id="codex" class="action assistant-action">用 Codex 创建 ↗</button><button id="parse" class="action secondary">离线读成规则</button></div>
+          <div id="handoff-info" role="status" aria-live="polite"></div>
+          <div id="feedback" role="status" aria-live="polite"></div>
+          <div class="rule-summary" id="summary"></div>
+          <fieldset id="range-settings"><legend>回测日期</legend>
+            <label>起始日<input type="date" id="date-start" required></label>
+            <label>截止日<input type="date" id="date-end" required></label>
+          </fieldset>
+          <fieldset id="cost-settings"><legend>交易费用与滑点</legend>
+            <label>双边佣金（万分之）<input type="number" data-cost="commissionBps" min="0" max="1000" step="any" value="3"></label>
+            <label>单笔最低佣金（元）<input type="number" data-cost="minCommission" min="0" max="10000" step="0.01" value="5"></label>
+            <label>双边过户费（万分之）<input type="number" data-cost="transferBps" min="0" max="1000" step="any" value="0.1"></label>
+            <label>卖出印花税（万分之）<input type="number" data-cost="stampBps" min="0" max="1000" step="any" value="5"></label>
+            <label>单边滑点（万分之）<input type="number" data-cost="slippageBps" min="0" max="1000" step="any" value="0"></label>
+          </fieldset>
+          <button id="run" class="action primary">运行并保存 V1</button>
+        </section>
+        <section class="panel assistant">
+          <h2>取回 AI 提案</h2>
+          <p>从 Codex 草稿发送任务后，在这里导入它保存的 <code>strategy-proposal.json</code>。使用其他助手时，可以复制同一份任务。</p>
+          <div class="file-actions"><button id="copy" class="link">复制任务</button><button id="import" class="link">导入规则提案</button><input type="file" id="json" accept=".json,application/json" hidden></div>
+          <textarea id="copy-fallback" aria-label="可复制的协作任务" hidden readonly rows="5"></textarea>
+        </section>
+      </aside>
+      <section class="panel report" aria-labelledby="report-title">
+        <div class="report-head"><div><div class="eyebrow" id="report-state"></div><h2 id="report-title">回测报告</h2></div><div class="selectors"><label for="version">查看版本</label><select id="version"></select></div></div>
+        <div class="metrics" id="metrics"></div>
+        <div class="chart-head"><h3>资产净值</h3><div id="legend" class="legend"></div></div>
+        <canvas id="chart" role="img" aria-label="策略和合成基准的净值走势图"></canvas>
+        <div id="range" class="date-range"></div>
+        <div id="compare" hidden><h3>版本差异</h3><p id="diff"></p><div class="scroll"><table><thead><tr><th>版本</th><th>收益率</th><th>最大回撤</th><th>成交笔数</th><th>成交额（元）</th><th>费用（元）</th></tr></thead><tbody id="compare-rows"></tbody></table></div><details class="fills-diff"><summary id="fills-summary"></summary><div class="scroll ledger"><table><thead><tr><th>成交日</th><th>股票</th><th>方向</th><th>V1 股数</th><th id="qty-heading"></th></tr></thead><tbody id="changed-fills"></tbody></table></div></details></div>
+        <div class="section-head"><h3>交易明细</h3><div class="tabs"><button id="tab-trades" aria-pressed="true">已成交</button><button id="tab-skips" aria-pressed="false">未执行</button></div></div>
+        <div class="scroll ledger" tabindex="0" aria-label="逐笔记录"><table><thead id="ledger-head"></thead><tbody id="ledger"></tbody></table></div>
+        <details class="method"><summary>数据与回测假设</summary><p id="result-inputs"></p><p id="assumptions"></p></details>
+      </section>
+    </div>
+    <div id="open-modules"></div>
+  </main>
+</body>
+</html>
