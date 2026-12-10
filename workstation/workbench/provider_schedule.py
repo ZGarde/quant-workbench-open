@@ -72,8 +72,8 @@ def register_schedule(app,state,safely):
     def start():
         stop.clear()
         threading.Thread(target=worker,name='licensed-quote-subscription',daemon=True).start()
-    app.add_event_handler('startup',start)
-    app.add_event_handler('shutdown',stop.set)
+    app.router.add_event_handler('startup',start)
+    app.router.add_event_handler('shutdown',stop.set)
 
     @app.post('/api/provider/subscription')
     def configure_subscription(req:SubscriptionInput):

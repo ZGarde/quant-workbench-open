@@ -412,8 +412,8 @@ class MarketMacroService:
 
 def register_macro(app,state):
     service=MarketMacroService(state/'macro')
-    app.add_event_handler('startup',service.start)
-    app.add_event_handler('shutdown',service.close)
+    app.router.add_event_handler('startup',service.start)
+    app.router.add_event_handler('shutdown',service.close)
     base='/api/workbench/market-macro'
     app.get(base+'/snapshot')(service.snapshot)
 

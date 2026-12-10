@@ -85,8 +85,8 @@ def register_news(app,state):
         done.clear()
         Thread(target=worker,name='local-news-subscription',daemon=True).start()
 
-    app.add_event_handler('startup',start)
-    app.add_event_handler('shutdown',done.set)
+    app.router.add_event_handler('startup',start)
+    app.router.add_event_handler('shutdown',done.set)
     app.get(base)(status)
 
     @app.post(base+'/refresh')

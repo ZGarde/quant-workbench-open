@@ -134,8 +134,8 @@ def register_bulk(app,state,safely):
     def start():
         stopped.clear()
         threading.Thread(target=worker,name='daily-bulk-download',daemon=True).start()
-    app.add_event_handler('startup',start)
-    app.add_event_handler('shutdown',stopped.set)
+    app.router.add_event_handler('startup',start)
+    app.router.add_event_handler('shutdown',stopped.set)
 
     @app.get('/api/provider/bulk')
     def get_bulk():
