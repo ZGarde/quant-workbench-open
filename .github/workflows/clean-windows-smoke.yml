@@ -1,0 +1,72 @@
+name: Clean Windows workbench smoke test
+on:
+  push:
+    branches: ['test/clean-windows-smoke-20261210']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: workstation
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install release dependencies
+        run: python -m pip install -r requirements.txt httpx
+      - name: Core research regression
+        run: python -m unittest discover -s tests -p test_research.py -v
+      - name: Full clean-install regression
+        if: always()
+        run: python -m unittest discover -s tests -v
+  read-only-provider:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: workstation
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install release dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Read-only provider and actual-data smoke test
+        shell: bash
+        env:
+          PROVIDER_TOKEN: ${{ secrets.ALPHA_SMOKE_PROVIDER_TOKEN }}
+          PROVIDER_ENDPOINT: ${{ secrets.ALPHA_SMOKE_PROVIDER_ENDPOINT }}
+          PROVIDER_KIND: ${{ vars.ALPHA_SMOKE_PROVIDER_KIND }}
+        run: |
+          python - <<'PY'
+          import os, tempfile
+          from pathlib import Path
+          from workbench import provider, provider_client
+          from workbench.research_rules import read_bars, config, validate_rule, replay
+          token = os.environ.get("PROVIDER_TOKEN", "")
+          endpoint = os.environ.get("PROVIDER_ENDPOINT", "")
+          kind = os.environ.get("PROVIDER_KIND", "") or "custom"
+          if not token or not endpoint:
+              print("SKIPPED: provider credentials have not been configured; no external requests made.")
+              raise SystemExit(0)
+          try:
+              with tempfile.TemporaryDirectory() as tmp:
+                  state = Path(tmp)
+                  provider_client.save_profile(state, kind, endpoint, token)
+                  result = provider.sync(state, "daily", "600000.SH", "2025-10-13", "2025-10-24", strict_fields=True)
+                  bars = read_bars(state, "2025-10-24", ["600000.SH"])
+                  assert len(bars) >= 7 and bars["limit_up"].notna().all() and bars["limit_down"].notna().all() and bars["suspended"].notna().all()
+                  rule = validate_rule({"id":"ci-provider-smoke","signal":{"kind":"momentum","lookback":2},"top_n":1,"rebalance_sessions":1,"symbols":["600000.SH"]})
+                  report = replay(state,rule,config({"execution_mode":"strict"}),bars,"2025-10-16","2025-10-24")
+                  assert report["daily"] and report["summary"]["path_qualified"]
+                  print("PASS: actual daily data ingested; strict replay produced", len(report["daily"]), "sessions.")
+          except Exception as exc:
+              print("FAIL: provider/replay smoke test failed (" + type(exc).__name__ + "); raw data and credentials intentionally omitted.")
+              raise SystemExit(1)
+          PY
